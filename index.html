@@ -4,647 +4,174 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>놀젠 스튜디오</title>
+    <meta name="description" content="명함, 전단지, 책자 디자인부터 모바일 앱, 게임, 소프트웨어 개발까지. 제주의 놀젠 스튜디오입니다.">
+    <meta property="og:title" content="놀젠 스튜디오">
+    <meta property="og:description" content="명함 한 장부터 게임까지, 제주에서 만듭니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nolzenstudio.github.io/">
+    <meta property="og:image" content="https://nolzenstudio.github.io/NolZen%20studio%20icon%20H.jpg">
     <link rel="icon" href="NolZen studio icon H.ico" type="image/x-icon">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        // Tailwind CSS configuration with custom theme and animations
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        'primary-500': '#EF4444',
-                        'primary-600': '#DC2626',
-                        'primary-700': '#B91C1C',
-                        'gray-950': '#0A0A0A',
-                    },
-                    animation: {
-                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
-                        'scale-in': 'scaleIn 0.3s ease-out forwards',
-                        'slide-down': 'slideDown 0.5s ease-out forwards',
-                        'slide-up': 'slideUp 0.5s ease-out forwards',
-                    },
-                    keyframes: {
-                        fadeInUp: {
-                            '0%': { opacity: 0, transform: 'translateY(20px)' },
-                            '100%': { opacity: 1, transform: 'translateY(0)' },
-                        },
-                        scaleIn: {
-                            '0%': { transform: 'scale(0.95)', opacity: 0 },
-                            '100%': { transform: 'scale(1)', opacity: 1 },
-                        },
-                        slideDown: {
-                            '0%': { transform: 'translateY(-100%)', opacity: 0 },
-                            '100%': { transform: 'translateY(0)', opacity: 1 },
-                        },
-                        slideUp: {
-                            '0%': { transform: 'translateY(0)', opacity: 1 },
-                            '100%': { transform: 'translateY(-100%)', opacity: 0 },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Custom styles for body, sections, and navigation */
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-            @apply text-gray-800 bg-gray-50;
-        }
-        .section-padding {
-            @apply py-20 md:py-28;
-        }
-        .container {
-            @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
-        }
-        .nav-link.active {
-            @apply text-primary-500 font-semibold border-b-2 border-primary-500;
-        }
-        .hero-bg {
-            background-image: url('https://placehold.co/1920x1080/4A5568/FFFFFF?text=NolzenStudio');
-            background-size: cover;
-            background-position: center;
-        }
-        .tab-link.active-tab {
-            @apply bg-white border-primary-500 text-primary-500 shadow-sm font-semibold;
-        }
-        .accordion-header.active {
-            @apply bg-primary-50 text-primary-700;
-        }
-        /* Mobile menu specific styles for animation */
-        #mobile-menu.hidden-menu {
-            animation: slideUp 0.5s ease-out forwards;
-        }
-        #mobile-menu.show-menu {
-            animation: slideDown 0.5s ease-out forwards;
-        }
-        /* Loading spinner animation */
-        @keyframes spin {
-            to { transform: rotate(360deg); }
-        }
-        .spinner {
-            animation: spin 1s linear infinite;
-        }
-    </style>
+    <link rel="preload" href="studio/gasoek-one.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="studio/site.css">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5299872243240948" crossorigin="anonymous"></script>
 </head>
-<body class="antialiased">
-    <!-- Header: Fixed navigation bar -->
-    <header class="bg-white shadow-lg fixed w-full z-50 transition-all duration-300" id="main-header">
-        <div class="container flex justify-between items-center py-4">
-            <h1 class="text-2xl sm:text-3xl font-bold text-primary-500 flex items-center whitespace-nowrap">
-                <img src="NolZen studio icon H.jpg" alt="놀젠 스튜디오 로고" class="h-8 w-8 sm:h-10 sm:w-10 mr-2 sm:mr-3 rounded-full shadow-md">
-                놀젠 스튜디오
-            </h1>
-            <!-- Desktop navigation -->
-            <nav class="hidden md:block">
-                <ul class="flex space-x-4 lg:space-x-8 whitespace-nowrap">
-                    <li><a href="#about" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">회사 소개</a></li>
-                    <li><a href="#services" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">서비스</a></li>
-                    <li><a href="#games" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">게임</a></li>
-                    <li><a href="#portfolio" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">포트폴리오</a></li>
-                    <li><a href="#faq" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">자주 묻는 질문</a></li>
-                </ul>
-            </nav>
-            <a href="#contact-modal" class="bg-primary-500 text-white px-6 py-3 rounded-full hover:bg-primary-600 transition duration-300 ease-in-out shadow-md font-semibold whitespace-nowrap hidden md:block">문의하기</a>
-            <!-- Mobile menu toggle button -->
-            <button id="menu-toggle" class="md:hidden text-gray-700 hover:text-primary-500 text-3xl focus:outline-none">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-        </div>
-        <!-- Mobile menu dropdown -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md rounded-b-lg">
-            <ul class="flex flex-col items-center py-4 space-y-4">
-                <li><a href="#about" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">회사 소개</a></li>
-                <li><a href="#services" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">서비스</a></li>
-                <li><a href="#games" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">게임</a></li>
-                <li><a href="#portfolio" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">포트폴리오</a></li>
-                <li><a href="#faq" class="nav-link text-gray-700 hover:text-primary-500 transition duration-300 ease-in-out py-2">자주 묻는 질문</a></li>
-                <li><a href="#contact-modal" class="nav-link bg-primary-500 text-white px-6 py-3 rounded-full hover:bg-primary-600 transition duration-300 ease-in-out shadow-md w-full text-center">문의하기</a></li>
-            </ul>
-        </div>
+<body>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#main"><img src="studio/wordmark.webp" alt="놀젠 스튜디오" width="480" height="147"></a>
+        <nav aria-label="주 메뉴"><a href="#services">서비스</a><a href="#games">게임</a><a href="#process">진행 절차</a><a href="#faq">질문</a><a class="cta" href="#contact">문의</a></nav>
+      </div>
     </header>
-    
-    <!-- Main content area -->
-    <main class="pt-[84px]">
-        <!-- Hero section with full screen background -->
-        <section id="hero" class="hero-bg h-screen flex items-center justify-center text-center text-white relative">
-            <div class="absolute inset-0 bg-black opacity-60"></div>
-            <div class="relative z-10 px-4">
-                <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 animate-fade-in-up">놀젠 스튜디오</h2>
-                <p class="text-xl sm:text-2xl md:text-3xl mb-8 font-light animate-fade-in-up delay-200">
-                    창의적인 디자인과 혁신적인 개발로 <br class="md:hidden">당신의 아이디어를 현실로 만듭니다.
-                </p>
-                <a href="#services" class="inline-block bg-primary-500 hover:bg-primary-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105 animate-fade-in-up delay-400">서비스 알아보기</a>
-            </div>
-        </section>
+    <main id="main">
+      <section class="hero wrap" id="services">
+        <div class="say" id="about">
+          <h1>명함 한&nbsp;장부터 게임까지</h1>
+          <p>놀젠 스튜디오는 제주에서 인쇄물을 디자인하고 앱, 게임, 소프트웨어를 개발합니다. 원판에서 필요한 일을 골라 보세요.</p>
+        </div>
+        <div class="wheel">
+          <svg viewBox="40 0 700 730" role="tablist" aria-label="서비스 고르기">
+            <g class="wedge" role="tab" id="tab-card" aria-controls="svc-card" aria-selected="true" aria-label="명함" tabindex="0" style="--dx:13.0px;--dy:-31.4px"><path fill="#e60012" d="M390 380L390.0 80.0A300 300 0 0 1 602.1 167.9Z"/><text fill="#fff"><tspan x="468" y="202">명함</tspan></text></g>
+            <g class="wedge" role="tab" id="tab-flyer" aria-controls="svc-flyer" aria-selected="false" aria-label="전단지·리플렛" tabindex="-1" style="--dx:31.4px;--dy:-13.0px"><path fill="#f39800" d="M390 380L602.1 167.9A300 300 0 0 1 690.0 380.0Z"/><text fill="#231815"><tspan x="579" y="295">전단지</tspan><tspan x="579" y="331">리플렛</tspan></text></g>
+            <g class="wedge" role="tab" id="tab-postcard" aria-controls="svc-postcard" aria-selected="false" aria-label="엽서·스티커" tabindex="-1" style="--dx:31.4px;--dy:13.0px"><path fill="#fff100" d="M390 380L690.0 380.0A300 300 0 0 1 602.1 592.1Z"/><text fill="#231815"><tspan x="579" y="451">엽서</tspan><tspan x="579" y="487">스티커</tspan></text></g>
+            <g class="wedge" role="tab" id="tab-book" aria-controls="svc-book" aria-selected="false" aria-label="책자" tabindex="-1" style="--dx:13.0px;--dy:31.4px"><path fill="#8fc31f" d="M390 380L602.1 592.1A300 300 0 0 1 390.0 680.0Z"/><text fill="#231815"><tspan x="468" y="580">책자</tspan></text></g>
+            <g class="wedge" role="tab" id="tab-app" aria-controls="svc-app" aria-selected="false" aria-label="모바일 앱" tabindex="-1" style="--dx:-13.0px;--dy:31.4px"><path fill="#00a0e9" d="M390 380L390.0 680.0A300 300 0 0 1 177.9 592.1Z"/><text fill="#231815"><tspan x="312" y="562">모바일</tspan><tspan x="312" y="598">앱</tspan></text></g>
+            <g class="wedge" role="tab" id="tab-software" aria-controls="svc-software" aria-selected="false" aria-label="소프트웨어" tabindex="-1" style="--dx:-31.4px;--dy:13.0px"><path fill="#1d2088" d="M390 380L177.9 592.1A300 300 0 0 1 90.0 380.0Z"/><text fill="#fff"><tspan x="201" y="451">소프트</tspan><tspan x="201" y="487">웨어</tspan></text></g>
+            <g class="wedge" role="tab" id="tab-game" aria-controls="svc-game" aria-selected="false" aria-label="모바일 게임" tabindex="-1" style="--dx:-31.4px;--dy:-13.0px"><path fill="#601986" d="M390 380L90.0 380.0A300 300 0 0 1 177.9 167.9Z"/><text fill="#fff"><tspan x="201" y="313">게임</tspan></text></g>
+            <image href="studio/stamp.webp" x="112" y="6" width="236" height="236"/>
+          </svg>
+        </div>
+        <div class="panels">
+          <article class="svc on" id="svc-card" role="tabpanel" aria-labelledby="tab-card" style="--c:#e60012;--t:#fff">
+<h2>명함</h2>
+<p>의견을 최대한 반영해 맞춤 디자인합니다. 시안 2종 가운데 하나를 고르고, 3회까지 수정할 수 있습니다.</p>
+<dl><div><dt>디자인 단면</dt><dd>5,000원</dd></div><div><dt>디자인 양면</dt><dd>10,000원</dd></div><div><dt>제작 200매</dt><dd>30,000원</dd></div><div><dt>제작 600매</dt><dd>80,000원</dd></div><div><dt>제작 1,000매</dt><dd>120,000원</dd></div></dl>
+<p class="fine">제작비는 기본 종이, 90×50mm 기준이며 용지, 재질, 사이즈, 후가공에 따라 달라집니다. 다시 제작할 때 간단한 수정은 디자인비가 없습니다.</p>
+<a class="ask" href="#contact" data-svc="명함">명함 문의하기</a>
+          </article>
+          <article class="svc" id="svc-flyer" role="tabpanel" aria-labelledby="tab-flyer" style="--c:#f39800;--t:#231815">
+<h2>전단지·리플렛</h2>
+<p>전단지와 리플렛을 디자인하고 인쇄까지 맡아 드립니다.</p><p>원하시면 바로 인쇄할 수 있는 PDF 파일로 전달합니다.</p>
+<a class="ask" href="#contact" data-svc="전단지·리플렛">전단지·리플렛 문의하기</a>
+          </article>
+          <article class="svc" id="svc-postcard" role="tabpanel" aria-labelledby="tab-postcard" style="--c:#fff100;--t:#231815">
+<h2>엽서·스티커</h2>
+<p>엽서, 초대장, 청첩장, 스티커를 디자인하고 제작합니다.</p><p>원하시면 바로 인쇄할 수 있는 PDF 파일로 전달합니다.</p>
+<a class="ask" href="#contact" data-svc="엽서·스티커">엽서·스티커 문의하기</a>
+          </article>
+          <article class="svc" id="svc-book" role="tabpanel" aria-labelledby="tab-book" style="--c:#8fc31f;--t:#231815">
+<h2>책자</h2>
+<p>글자 위주의 간단한 책과 날개가 없는 책표지를 디자인합니다.</p><p class="fine">삽화나 이미지는 직접 제공해 주셔야 하며, 제공한 자료의 저작권 책임은 고객에게 있습니다.</p>
+<a class="ask" href="#contact" data-svc="책자">책자 문의하기</a>
+          </article>
+          <article class="svc" id="svc-app" role="tabpanel" aria-labelledby="tab-app" style="--c:#00a0e9;--t:#231815">
+<h2>모바일 앱</h2>
+<p>iOS와 Android 앱을 네이티브 또는 하이브리드로 개발합니다.</p><p>기획부터 개발, 출시, 유지보수까지 함께합니다.</p>
+<a class="ask" href="#contact" data-svc="모바일 앱">모바일 앱 문의하기</a>
+          </article>
+          <article class="svc" id="svc-software" role="tabpanel" aria-labelledby="tab-software" style="--c:#1d2088;--t:#fff">
+<h2>소프트웨어</h2>
+<p>필요에 맞춘 웹과 데스크톱 소프트웨어를 개발합니다.</p><p>기획부터 개발, 출시, 유지보수까지 함께합니다.</p>
+<a class="ask" href="#contact" data-svc="소프트웨어">소프트웨어 문의하기</a>
+          </article>
+          <article class="svc" id="svc-game" role="tabpanel" aria-labelledby="tab-game" style="--c:#601986;--t:#fff">
+<h2>모바일 게임</h2>
+<p>다양한 장르의 모바일 게임을 기획하고 개발합니다.</p><p><a href="#games">직접 만든 게임, DICE ORBIT 보기</a></p>
+<a class="ask" href="#contact" data-svc="모바일 게임">모바일 게임 문의하기</a>
+          </article>
+        </div>
+      </section>
 
-        <!-- About section -->
-        <!--section id="about" class="section-padding bg-gray-50">
-            <div class="container">
-                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-primary-500">회사 소개</h2>
-                <div class="grid md:grid-cols-2 gap-12 place-items-center">
-                    <div class="text-center md:text-left space-y-4">
-                        <p class="text-lg leading-relaxed">
-                            놀젠 스튜디오는 **모바일 앱, 모바일 게임, 소프트웨어 개발**과 함께 다양한 **디자인 서비스**를 제공하는 크리에이티브 스튜디오입니다.
-                        </p>
-                        <p class="text-lg leading-relaxed">
-                            고객의 비전을 깊이 이해하고, 최상의 결과물을 위해 열정적으로 작업합니다. 혁신적인 아이디어와 섬세한 기술력으로 당신의 프로젝트를 성공으로 이끌어 드립니다.
-                        </p>
-                        <p class="text-lg leading-relaxed">
-                            다양한 인쇄물 디자인부터 맞춤형 소프트웨어 개발까지, 놀젠 스튜디오와 함께하세요.
-                        </p>
-                    </div>
-                    <div class="flex justify-center">
-                        <img src="https://placehold.co/600x400/94A3B8/FFFFFF?text=About+Image" alt="놀젠 스튜디오 아이콘" class="rounded-2xl shadow-xl w-full max-w-sm transform transition-transform duration-500 hover:scale-105">
-                    </div>
-                </div>
-            </div>
-        </section-->
+      <section class="games" id="games" aria-label="게임">
+        <a class="dice" href="diceorbit.html">
+          <img src="diceorbit/feature.png" alt="DICE ORBIT" width="1024" height="500" loading="lazy">
+          <div><h2>DICE ORBIT</h2><p>탄을 스쳐 무기 주사위를 다시 굴리며, 마지막 방주를 새 행성까지 지키는 레트로 탄막 로그라이트. Android용으로 Google Play 출시를 준비하고 있습니다.</p><span>게임 소개 보기</span></div>
+        </a>
+      </section>
 
-        <!-- 회사 소개 섹션 -->
-        <section id="about" class="section-padding bg-gray-50">
-            <div class="container">
-                <h2 class="text-4xl font-bold text-center mb-12 text-red-500 pt-20">회사 소개</h2>
-                <div>
-                    <div class="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto px-4">
-                        <div class="text-center md:text-left">
-                            <p class="text-lg leading-relaxed mb-4">놀젠 스튜디오는 모바일 앱, 모바일 게임, 소프트웨어 개발과 함께 다양한 디자인 서비스를 제공하는 크리에이티브 스튜디오입니다.</p>
-                            <p class="text-lg leading-relaxed mb-4">고객의 비전을 이해하고, 최상의 결과물을 위해 열정적으로 작업합니다. 혁신적인 아이디어와 섬세한 기술력으로 당신의 프로젝트를 성공으로 이끌어 드립니다.</p>
-                            <p class="text-lg leading-relaxed">다양한 인쇄물 디자인부터 맞춤형 소프트웨어 개발까지, 놀젠 스튜디오와 함께하세요.</p>
-                        </div>
-                        <div class="flex justify-center">
-                            <img src="NolZen studio icon H.jpg" alt="놀젠 스튜디오 아이콘" class="rounded-xl shadow-lg w-full max-w-sm">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <section class="process wrap" id="process">
+        <h2>인쇄물은 이렇게 진행합니다</h2>
+        <ol>
+          <li><i style="--p:20%"></i><h3>1. 상담</h3><p>원고 내용, 재질, 수량, 희망 납기일을 알려 주세요. 요구 조건을 충분히 상담한 뒤 시작합니다.</p></li>
+          <li><i style="--p:40%"></i><h3>2. 선불 결제</h3><p>인쇄물은 결제가 끝나야 초안 작업에 들어갑니다.</p></li>
+          <li><i style="--p:60%"></i><h3>3. 1차 시안</h3><p>결제를 확인하면 초안을 만들어 1차 시안을 보여 드립니다.</p></li>
+          <li><i style="--p:80%"></i><h3>4. 수정 3회</h3><p>부분 수정과 오탈자 확인은 3회까지 가능합니다. 전면 수정은 추가 금액이 있습니다.</p></li>
+          <li><i style="--p:100%"></i><h3>5. 승인과 제작</h3><p>최종 승인을 받은 뒤에만 인쇄합니다. 완성된 인쇄물은 착불로 보내 드립니다.</p></li>
+        </ol>
+      </section>
 
-        <!-- Services section with tabbed interface -->
-        <section id="services" class="section-padding bg-gray-50">
-            <div class="container place-items-center">
-                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-primary-500 pt-20">서비스 상세 설명</h2>
-                <div class="flex justify-center mb-8 flex-wrap gap-4">
-                    <button class="tab-link px-6 py-3 text-base sm:text-lg font-medium rounded-full border-2 border-transparent transition duration-300 ease-in-out hover:bg-gray-100" data-tab="tab-design">
-                        <i class="fas fa-paint-brush mr-2"></i>디자인 서비스
-                    </button>
-                    <button class="tab-link px-6 py-3 text-base sm:text-lg font-medium rounded-full border-2 border-transparent transition duration-300 ease-in-out hover:bg-gray-100" data-tab="tab-process-desc">
-                        <i class="fas fa-sync-alt mr-2"></i>진행 절차
-                    </button>
-                    <button class="tab-link px-6 py-3 text-base sm:text-lg font-medium rounded-full border-2 border-transparent transition duration-300 ease-in-out hover:bg-gray-100" data-tab="tab-development">
-                        <i class="fas fa-code mr-2"></i>개발 서비스
-                    </button>
-                </div>
+      <section class="faq wrap" id="faq">
+        <h2>자주 묻는 질문</h2>
+        <div>
+          <details name="faq"><summary>견적은 어떻게 정해지나요?</summary><p>용지, 수량, 작업 범위 같은 조건을 살펴 적정하고 신중하게 견적을 내 드립니다.</p></details>
+          <details name="faq"><summary>A/S와 환불 규정은 어떻게 되나요?</summary><p><b>A/S:</b> 저희가 확인하지 못했거나 잘못 표기한 실수는 다시 제작해 드립니다. 최종 시안을 확인하신 뒤 고객님의 부주의로 생긴 문제는 책임지지 않습니다.</p><p><b>환불:</b> 디자인 작업을 시작한 뒤 취소하실 경우, 1일이 지났다면 80%를, 시안이 1차라도 나왔다면 60%를 환불해 드립니다. 최종 시안을 확인하신 뒤에는 환불되지 않습니다.</p></details>
+          <details name="faq"><summary>원본 파일도 받을 수 있나요?</summary><p>기본적으로 원본 파일은 제공하지 않습니다. 꼭 필요하시면 가격을 합의한 뒤 수정 가능한 PDF 파일로 전달해 드립니다.</p></details>
+          <details name="faq"><summary>작업물이 포트폴리오에 쓰이나요?</summary><p>완료된 작업물은 고지 없이 포트폴리오로 이용될 수 있으며, 디자인 저작권은 놀젠 스튜디오에 있습니다.</p></details>
+        </div>
+      </section>
 
-                <div id="tab-design" class="tab-content bg-white p-8 md:p-12 rounded-2xl shadow-lg transition-all duration-500 ease-in-out transform scale-95 opacity-0">
-                    <h3 class="text-3xl font-bold mb-6 text-gray-900 text-center">디자인</h3>
-                    <div class="space-y-8">
-                        <div>
-                            <p class="text-2xl font-semibold mb-2 text-primary-500">명함 디자인 및 제작</p>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>맞춤형 디자인으로 고객의 의견을 최대한 반영합니다.</li>
-                                <li>**디자인 비용**: 단면 5,000원, 양면 10,000원</li>
-                                <li>**제작 비용 (기본 종이, 90x50mm)**:
-                                    <ul class="list-circle list-inside ml-6 mt-2 space-y-1">
-                                        <li>200매: 30,000원</li>
-                                        <li>600매: 80,000원</li>
-                                        <li>1,000매: 120,000원</li>
-                                    </ul>
-                                </li>
-                                <li>시안 2종 제시 후 1종 선택, 수정 3회 가능합니다.</li>
-                                <li>재생산 시 간단한 수정은 디자인 비용이 무료입니다.</li>
-                            </ul>
-                            <p class="text-sm text-gray-500 mt-4">
-                                **주의사항**: 인쇄 비용은 용지, 재질, 사이즈, 후가공에 따라 달라질 수 있습니다.
-                            </p>
-                        </div>
-                        <div>
-                            <h4 class="text-2xl font-semibold mb-4 text-primary-500">그 외 디자인</h4>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>**대상**: 전단지, 리플렛, 엽서(초대장, 청첩장), 스티커, 책자 디자인</li>
-                                <li>글자 위주의 간단한 책, 날개가 없는 책표지도 진행합니다.</li>
-                                <li>원할 경우 즉시 인쇄 가능한 PDF 파일로 전달됩니다.</li>
-                            </ul>
-                            <p class="text-sm text-gray-500 mt-4">
-                                **주의사항**: 책자 디자인 시 필요한 삽화나 이미지는 고객이 직접 제공해야 하며, 저작권 문제는 고객에게 책임이 있습니다.
-                            </p>
-                        </div>
-                    </div>                   
-                </div>
-
-                <div id="tab-development" class="tab-content bg-white p-8 md:p-12 rounded-2xl shadow-lg hidden transition-all duration-500 ease-in-out transform scale-95 opacity-0">
-                    <h3 class="text-3xl font-bold mb-6 text-gray-900 text-center">개발</h3>
-                    <div class="space-y-8">
-                        <p class="text-2xl font-semibold text-primary-500">모바일 앱, 모바일 게임, 소프트웨어 개발</p>
-                        <p class="text-lg text-gray-700">
-                            기획부터 개발, 런칭, 유지보수까지 모든 과정을 함께하며 고객의 비즈니스 목표 달성을 위한 최적의 솔루션을 제시합니다.
-                        </p>
-                        <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                            <li><i class="fab fa-apple mr-2 text-gray-500"></i><i class="fab fa-android mr-2 text-gray-500"></i>모바일 앱 개발: iOS, Android 네이티브 및 하이브리드 앱 개발</li>
-                            <li><i class="fas fa-gamepad mr-2 text-gray-500"></i>모바일 게임 개발: 다양한 장르의 모바일 게임 기획 및 개발</li>
-                            <li><i class="fas fa-desktop mr-2 text-gray-500"></i>소프트웨어 개발: 맞춤형 웹/데스크톱 소프트웨어 및 솔루션 개발</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div id="tab-process-desc" class="tab-content bg-white p-8 md:p-12 rounded-2xl shadow-lg hidden transition-all duration-500 ease-in-out transform scale-95 opacity-0">
-                    <h3 class="text-3xl font-bold mb-6 text-gray-900 text-center">진행 절차</h3>
-                    <div class="space-y-8">
-                        <div>
-                            <p class="text-2xl font-semibold mb-2 text-primary-500">1. 상담 및 요구사항 정의</p>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>명함, 전단지 등은 원고 내용, 재질, 수량, 희망 납기일 등 상세 정보가 필요합니다.</li>
-                                <li>고객의 요구 조건을 충분히 상담한 후 작업에 착수합니다.</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <p class="text-2xl font-semibold mb-2 text-primary-500">2. 선불 결제</p>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>모든 인쇄물은 상담 후 선불 결제가 완료되어야 초안 작업이 진행됩니다.</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <p class="text-2xl font-semibold mb-2 text-primary-500">3. 초안 작업 및 1차 시안 제시</p>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>결제 확인 후 디자인 초안 작업에 착수하며, 1차 시안을 제시합니다.</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <p class="text-2xl font-semibold mb-2 text-primary-500">4. 수정 및 피드백 (3회)</p>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>1차 시안 이후 3회까지 부분 수정 및 오탈자 확인이 가능합니다.</li>
-                                <li>전면 수정 시 추가 금액이 발생하니, 시안 요청 시 최대한 자세한 요구사항을 전달해주세요.</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <p class="text-2xl font-semibold mb-2 text-primary-500">5. 최종 승인 및 제작/전달</p>
-                            <ul class="list-disc list-inside text-lg space-y-2 text-gray-700">
-                                <li>고객의 최종 승인 후에만 인쇄 제작이 진행됩니다.</li>
-                                <li>완성된 작업물은 고객에게 안전하게 전달됩니다.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Games section -->
-        <section id="games" class="section-padding bg-gray-50">
-            <div class="container">
-                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-primary-500 pt-20">게임</h2>
-                <a href="diceorbit.html" class="block max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-xl bg-white">
-                    <img src="diceorbit/feature.png" alt="DICE ORBIT" width="1024" height="500" loading="lazy" class="w-full h-auto">
-                    <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-2">DICE ORBIT</h3>
-                        <p class="text-lg text-gray-700 mb-3">탄을 스쳐 무기 주사위를 다시 굴리며, 마지막 방주를 새 행성까지 지키는 레트로 탄막 로그라이트.</p>
-                        <p class="text-gray-500 mb-4">Android, Google Play 출시 준비 중</p>
-                        <span class="text-primary-500 font-semibold underline">게임 소개 보기</span>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <!-- Portfolio section with interactive items -->
-        <section id="portfolio" class="section-padding bg-gray-50">
-            <div class="container justify-center">
-                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-primary-500 pt-20">포트폴리오</h2>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 place-items-center">
-                    <div class="portfolio-item relative overflow-hidden rounded-2xl shadow-xl group cursor-pointer transform hover:scale-105 transition-transform duration-300">
-                        <img src="https://placehold.co/600x400/FF5733/FFFFFF?text=명함+디자인" alt="명함 디자인" class="w-full h-64 object-cover">
-                        <div class="portfolio-overlay absolute inset-0 bg-primary-500 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-white text-2xl font-semibold">명함 디자인</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item relative overflow-hidden rounded-2xl shadow-xl group cursor-pointer transform hover:scale-105 transition-transform duration-300">
-                        <img src="https://placehold.co/600x400/33FF57/FFFFFF?text=전단지+디자인" alt="전단지 디자인" class="w-full h-64 object-cover">
-                        <div class="portfolio-overlay absolute inset-0 bg-primary-500 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-white text-2xl font-semibold">전단지 디자인</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item relative overflow-hidden rounded-2xl shadow-xl group cursor-pointer transform hover:scale-105 transition-transform duration-300">
-                        <img src="https://placehold.co/600x400/5733FF/FFFFFF?text=리플렛+디자인" alt="리플렛 디자인" class="w-full h-64 object-cover">
-                        <div class="portfolio-overlay absolute inset-0 bg-primary-500 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-white text-2xl font-semibold">리플렛 디자인</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item relative overflow-hidden rounded-2xl shadow-xl group cursor-pointer transform hover:scale-105 transition-transform duration-300">
-                        <img src="https://placehold.co/600x400/87CEEB/000000?text=모바일+앱+개발" alt="모바일 앱 개발" class="w-full h-64 object-cover">
-                        <div class="portfolio-overlay absolute inset-0 bg-primary-500 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-white text-2xl font-semibold">모바일 앱 개발</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item relative overflow-hidden rounded-2xl shadow-xl group cursor-pointer transform hover:scale-105 transition-transform duration-300">
-                        <img src="https://placehold.co/600x400/90EE90/000000?text=모바일+게임+개발" alt="모바일 게임 개발" class="w-full h-64 object-cover">
-                        <div class="portfolio-overlay absolute inset-0 bg-primary-500 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-white text-2xl font-semibold">모바일 게임 개발</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item relative overflow-hidden rounded-2xl shadow-xl group cursor-pointer transform hover:scale-105 transition-transform duration-300">
-                        <img src="https://placehold.co/600x400/DDA0DD/000000?text=소프트웨어+개발" alt="소프트웨어 개발" class="w-full h-64 object-cover">
-                        <div class="portfolio-overlay absolute inset-0 bg-primary-500 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                            <span class="text-white text-2xl font-semibold">소프트웨어 개발</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ section with accordion -->
-        <section id="faq" class="section-padding bg-gray-50">
-            <div class="container justify-center">
-                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-primary-500 pt-20">자주 묻는 질문</h2>
-                <div class="max-w-4xl mx-auto space-y-4">
-                    <div class="accordion-item bg-gray-50 rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl">
-                        <button class="accordion-header w-full text-left p-6 text-xl font-semibold text-gray-900 flex justify-between items-center transition duration-300 ease-in-out">
-                            서비스 견적은 어떻게 산정되나요?
-                            <span class="accordion-icon text-3xl transform transition-transform duration-300">+</span>
-                        </button>
-                        <div class="accordion-content p-6 border-t border-gray-200 hidden">
-                            <p class="text-lg leading-relaxed text-gray-700">다양한 조건을 참고하여 적정하고 신중하게 견적을 내드립니다.</p>
-                        </div>
-                    </div>
-                    <div class="accordion-item bg-gray-50 rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl">
-                        <button class="accordion-header w-full text-left p-6 text-xl font-semibold text-gray-900 flex justify-between items-center transition duration-300 ease-in-out">
-                            A/S 또는 환불 규정은 어떻게 되나요?
-                            <span class="accordion-icon text-3xl transform transition-transform duration-300">+</span>
-                        </button>
-                        <div class="accordion-content p-6 border-t border-gray-200 hidden">
-                            <p class="text-lg leading-relaxed mb-4 text-gray-700">
-                                <strong>A/S</strong>: 스튜디오 측의 확실한 실수(확인하지 못한 부분, 잘못 표기한 경우)는 재제작 해드립니다. 하지만 최종 시안 확인 후 고객님의 부주의로 일어난 문제는 책임지지 않습니다.
-                            </p>
-                            <p class="text-lg leading-relaxed text-gray-700">
-                                <strong>환불</strong>: 디자인 작업이 착수된 후 취소하실 경우, 1일이 지났다면 80%를 환불해 드리며, 시안이 1차라도 나왔다면 60%를 환불해 드립니다. 최종 시안 확인 후 취소는 환불되지 않습니다.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="accordion-item bg-gray-50 rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl">
-                        <button class="accordion-header w-full text-left p-6 text-xl font-semibold text-gray-900 flex justify-between items-center transition duration-300 ease-in-out">
-                            작업물 원본 파일도 받을 수 있나요?
-                            <span class="accordion-icon text-3xl transform transition-transform duration-300">+</span>
-                        </button>
-                        <div class="accordion-content p-6 border-t border-gray-200 hidden">
-                            <p class="text-lg leading-relaxed text-gray-700">
-                                기본적인 원본 파일은 제공하지 않습니다. 하지만 꼭 필요한 경우 가격 합의 후 수정 가능한 PDF 파일로 전달됩니다.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="accordion-item bg-gray-50 rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl">
-                        <button class="accordion-header w-full text-left p-6 text-xl font-semibold text-gray-900 flex justify-between items-center transition duration-300 ease-in-out">
-                            어떤 서비스를 전문적으로 제공하나요?
-                            <span class="accordion-icon text-3xl transform transition-transform duration-300">+</span>
-                        </button>
-                        <div class="accordion-content p-6 border-t border-gray-200 hidden">
-                            <p class="text-lg leading-relaxed text-gray-700">
-                                명함, 전단지, 리플렛, 엽서, 스티커 디자인 및 제작을 전문적으로 제공하며, 인쇄 시 착불로 보내드립니다. 또한 모바일 앱, 모바일 게임, 소프트웨어 개발도 전문적으로 진행합니다.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact CTA section -->
-        <!--section id="contact" class="bg-gray-950 text-white py-20">
-            <div class="container text-center">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-primary-500">준비되셨나요?</h2>
-                <p class="text-xl mb-10 text-gray-300">지금 바로 문의하여 당신의 아이디어를 현실로 만들어보세요.</p>
-                <a href="#contact-modal" class="bg-primary-500 text-white font-bold py-4 px-12 rounded-full shadow-lg hover:bg-primary-600 transition duration-300 ease-in-out transform hover:scale-105">
-                    문의하기
-                </a>
-            </div>
-        </section-->
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <div>
+            <h2>무엇을 만들까요?</h2>
+            <p class="mail"><a href="mailto:nolzenstudio@gmail.com">nolzenstudio@gmail.com</a> <button type="button" id="copy">주소 복사</button></p>
+            <p>평일 오전 10시부터 오후 4시까지 상담합니다. 주말은 쉬지만 상담은 가능합니다.</p>
+          </div>
+          <form id="ask" action="mailto:nolzenstudio@gmail.com" method="post" enctype="text/plain">
+            <label for="svc">필요한 일</label>
+            <select id="svc" name="서비스"><option>명함</option><option>전단지·리플렛</option><option>엽서·스티커</option><option>책자</option><option>모바일 앱</option><option>소프트웨어</option><option>모바일 게임</option><option>기타</option></select>
+            <label for="msg">내용</label>
+            <textarea id="msg" name="내용" rows="5" required placeholder="수량, 희망 납기일, 참고할 내용을 적어 주세요."></textarea>
+            <button type="submit">메일 앱에서 이어 쓰기</button>
+            <p class="fine" id="note" role="status">누르면 메일 앱이 열립니다. 메일 앱에서 보내기까지 눌러야 접수됩니다.</p>
+          </form>
+        </div>
+      </section>
     </main>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-gray-400 py-10 rounded-t-lg">
-        <div class="container text-center">
-            <p class="text-sm mb-2"><a href="privacy-policy.html" class="text-gray-400 hover:text-white underline">개인정보처리방침</a> | 사업자등록번호 : 213-12-99626 | 통신판매업 신고번호 : 2025-제주일도2-0029</p>
-            <p class="text-sm mb-2">주소: 제주도 제주시 고마로 9길 4</p>
-            <p class="text-lg font-semibold text-gray-300 mb-2">&copy; 2023 NolzenStudio. All rights reserved.</p>
-            <p class="text-md font-medium text-gray-300">상담시간: 평일 오전 10시부터 오후 4시까지</p>
-            <p class="text-sm">주말은 기본적으로 휴무지만, 상담 가능합니다.</p>
-            <p class="text-sm mt-2">완료된 작업물은 고지 없이 포트폴리오로 이용될 수 있으며 디자인 저작권은 놀젠 스튜디오에 있습니다.</p>
-        </div>
+    <footer class="foot">
+      <div class="wrap">
+        <p>상호: 놀젠 스튜디오, 대표자: 김현욱<br>사업자등록번호: 213-12-99626<br>통신판매업 신고번호: 2025-제주일도2-0029<br>주소: 제주도 제주시 고마로 9길 4</p>
+        <p><a href="diceorbit-privacy.html">DICE ORBIT 개인정보처리방침</a></p>
+        <p>&copy; 2023–2026 NolzenStudio</p>
+      </div>
     </footer>
-
-    <!-- Contact Modal -->
-    <div id="contact-modal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-[100] hidden p-4">
-        <div class="bg-white p-8 rounded-3xl shadow-2xl w-full max-w-lg relative animate-scale-in">
-            <button class="close-button absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-4xl font-light leading-none">&times;</button>
-            <h2 class="text-3xl font-bold text-center mb-8 text-primary-500">문의하기</h2>
-            <!-- Contact form container -->
-            <div id="form-container">
-                <form id="contact-form" class="space-y-6">
-                    <div>
-                        <label for="name" class="block text-lg font-medium text-gray-700 mb-2">이름:</label>
-                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-500 focus:border-primary-500 text-lg">
-                    </div>
-                    <div>
-                        <label for="email" class="block text-lg font-medium text-gray-700 mb-2">이메일:</label>
-                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-500 focus:border-primary-500 text-lg">
-                    </div>
-                    <div>
-                        <label for="message" class="block text-lg font-medium text-gray-700 mb-2">메시지:</label>
-                        <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary-500 focus:border-primary-500 text-lg"></textarea>
-                    </div>
-                    <button type="submit" id="submit-button" class="w-full bg-primary-500 text-white font-bold py-4 rounded-full hover:bg-primary-600 transition duration-300 ease-in-out shadow-md text-lg">
-                        문의 전송
-                    </button>
-                </form>
-            </div>
-            <!-- Loading state container (initially hidden) -->
-            <div id="loading-message" class="hidden text-center">
-                <div class="text-primary-500 mb-4">
-                    <i class="fas fa-spinner fa-spin text-5xl"></i>
-                </div>
-                <p class="text-2xl font-semibold text-gray-800 mb-2">문의를 전송하는 중입니다...</p>
-                <p class="text-gray-600">잠시만 기다려주세요.</p>
-            </div>
-            <!-- Success message container (initially hidden) -->
-            <div id="success-message" class="hidden text-center">
-                <div class="text-green-500 mb-4">
-                    <i class="fas fa-check-circle text-5xl"></i>
-                </div>
-                <p class="text-2xl font-semibold text-gray-800 mb-2">문의가 성공적으로 접수되었습니다!</p>
-                <p class="text-gray-600">최대한 빠르게 답변드리겠습니다.</p>
-            </div>
-        </div>
-    </div>
-
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Function to handle tab clicks
-            const tabLinks = document.querySelectorAll('.tab-link');
-            const tabContents = document.querySelectorAll('.tab-content');
-            function showTab(targetId) {
-                tabLinks.forEach(item => item.classList.remove('active-tab', 'font-semibold'));
-                tabContents.forEach(item => {
-                    item.classList.add('hidden', 'scale-95', 'opacity-0');
-                });
-                const activeLink = document.querySelector(`[data-tab="${targetId}"]`);
-                const activeContent = document.getElementById(targetId);
-                if (activeLink) activeLink.classList.add('active-tab', 'font-semibold');
-                if (activeContent) activeContent.classList.remove('hidden');
-                setTimeout(() => {
-                    if (activeContent) {
-                        activeContent.classList.remove('scale-95', 'opacity-0');
-                    }
-                }, 10);
-            }
-            tabLinks.forEach(link => {
-                link.addEventListener('click', function() {
-                    showTab(this.getAttribute('data-tab'));
-                });
-            });
-            // Show the first tab by default
-            const initialTab = document.querySelector('.tab-link');
-            if(initialTab) showTab(initialTab.getAttribute('data-tab'));
-
-            // Accordion menu functionality (FAQ)
-            const accordionHeaders = document.querySelectorAll('.accordion-header');
-            accordionHeaders.forEach(header => {
-                header.addEventListener('click', function() {
-                    const content = this.nextElementSibling;
-                    const icon = this.querySelector('.accordion-icon');
-                    const isActive = content.classList.contains('hidden');
-
-                    accordionHeaders.forEach(item => {
-                        item.nextElementSibling.classList.add('hidden');
-                        item.querySelector('.accordion-icon').textContent = '+';
-                        item.classList.remove('active');
-                    });
-
-                    if (isActive) {
-                        content.classList.remove('hidden');
-                        icon.textContent = '-';
-                        this.classList.add('active');
-                    }
-                });
-            });
-
-            // Header navigation active state on scroll
-            const sections = document.querySelectorAll('section[id]');
-            const navLinks = document.querySelectorAll('.nav-link');
-            const header = document.getElementById('main-header');
-
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop - header.offsetHeight - 50;
-                    const sectionHeight = section.clientHeight;
-                    if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-                        current = section.getAttribute('id');
-                    }
-                });
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href').includes(current)) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-
-            // Modal popup functionality
-            const modal = document.getElementById('contact-modal');
-            const formContainer = document.getElementById('form-container');
-            const loadingMessage = document.getElementById('loading-message');
-            const successMessage = document.getElementById('success-message');
-            const contactButtons = document.querySelectorAll('a[href="#contact-modal"]');
-            const closeButton = document.querySelector('.close-button');
-
-            contactButtons.forEach(button => {
-                button.addEventListener('click', (e) => {
-                    e.preventDefault();
-                    modal.classList.remove('hidden');
-                    formContainer.classList.remove('hidden');
-                    loadingMessage.classList.add('hidden');
-                    successMessage.classList.add('hidden');
-                });
-            });
-            closeButton.addEventListener('click', () => {
-                modal.classList.add('hidden');
-            });
-            window.addEventListener('click', (e) => {
-                if (e.target === modal) {
-                    modal.classList.add('hidden');
-                }
-            });
-
-            // Form submission handling (simulates an API call)
-            const contactForm = document.getElementById('contact-form');
-            contactForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
-
-                // 폼 데이터 수집
-                const formData = new FormData(contactForm);
-                const data = Object.fromEntries(formData.entries());
-
-                // 로딩 상태 표시
-                formContainer.classList.add('hidden');
-                loadingMessage.classList.remove('hidden');
-
-                try {
-                    // 실제 서버로 데이터를 전송하는 로직을 시뮬레이션
-                    // 실제 사용 시 이 부분을 fetch() 또는 axios 등으로 변경해야 합니다.
-                    await new Promise(resolve => setTimeout(resolve, 2000)); // 2초 대기 시뮬레이션
-
-                    // 성공 메시지 표시
-                    loadingMessage.classList.add('hidden');
-                    successMessage.classList.remove('hidden');
-
-                    // 폼 초기화
-                    contactForm.reset();
-
-                } catch (error) {
-                    console.error('문의 전송 실패:', error);
-                    // 실패 메시지 표시 (필요 시)
-                    loadingMessage.classList.add('hidden');
-                    formContainer.classList.remove('hidden');
-                    // 이 부분에 실패 메시지를 사용자에게 보여주는 UI를 추가할 수 있습니다.
-                }
-            });
-
-            // Mobile menu toggle with animation
-            const menuToggle = document.getElementById('menu-toggle');
-            const mobileMenu = document.getElementById('mobile-menu');
-            menuToggle.addEventListener('click', () => {
-                const isHidden = mobileMenu.classList.contains('hidden');
-                if (isHidden) {
-                    mobileMenu.classList.remove('hidden', 'hidden-menu');
-                    mobileMenu.classList.add('show-menu');
-                } else {
-                    mobileMenu.classList.remove('show-menu');
-                    mobileMenu.classList.add('hidden-menu');
-                    setTimeout(() => {
-                        mobileMenu.classList.add('hidden');
-                    }, 500); // Wait for the animation to finish before hiding
-                }
-            });
-
-            // Smooth scroll for nav links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    document.querySelector(this.getAttribute('href')).scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                    if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
-                         mobileMenu.classList.add('hidden');
-                    }
-                });
-            });
+      const tabs = [...document.querySelectorAll('.wedge')], svc = document.getElementById('svc');
+      function pick(tab, focus) {
+        tabs.forEach(t => {
+          const on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on', on);
         });
+        svc.value = tab.getAttribute('aria-label');
+        if (focus) tab.focus();
+      }
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => {
+          pick(t);
+          // 휴대폰에서는 바뀐 설명이 화면 아래에 있어 보이는 곳까지 올린다
+          const top = document.querySelector('.svc.on').getBoundingClientRect().top;
+          if (top > innerHeight * .6) scrollBy({ top: top - innerHeight * .5 });
+        });
+        t.addEventListener('keydown', e => {
+          const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+          if (step) { e.preventDefault(); pick(tabs[(i + step + tabs.length) % tabs.length], true); }
+        });
+      });
+      document.documentElement.classList.add('js');
+
+      const mail = 'nolzenstudio@gmail.com', note = document.getElementById('note');
+      document.getElementById('ask').addEventListener('submit', e => {
+        e.preventDefault();
+        const body = document.getElementById('msg').value;
+        location.href = 'mailto:' + mail + '?subject=' + encodeURIComponent('[문의] ' + svc.value) + '&body=' + encodeURIComponent(body);
+        note.textContent = '메일 앱이 열리지 않으면 ' + mail + ' 으로 직접 보내 주세요.';
+      });
+      document.getElementById('copy').addEventListener('click', async e => {
+        try { await navigator.clipboard.writeText(mail); e.target.textContent = '복사했습니다'; }
+        catch { e.target.textContent = '주소를 길게 눌러 복사해 주세요'; }
+      });
     </script>
 </body>
 </html>
