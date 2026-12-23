@@ -4,114 +4,140 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DICE ORBIT - 놀젠 스튜디오</title>
-  <meta name="description" content="탄을 스쳐 리롤 토큰을 모으고, 무기 주사위를 d6에서 d12까지 키우는 레트로 궤도 탄막 로그라이트.">
+  <meta name="description" content="탄을 스쳐 무기 주사위를 다시 굴리며, 마지막 방주를 새 행성까지 지키는 레트로 탄막 로그라이트.">
+  <meta name="theme-color" content="#05060f">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="DICE ORBIT">
-  <meta property="og:description" content="탄을 스쳐 리롤 토큰을 모으고, 무기 주사위를 d6에서 d12까지 키우는 레트로 궤도 탄막 로그라이트.">
+  <meta property="og:description" content="탄을 스쳐 무기 주사위를 다시 굴리며, 마지막 방주를 새 행성까지 지키는 레트로 탄막 로그라이트.">
+  <meta property="og:url" content="https://nolzenstudio.github.io/diceorbit.html">
   <meta property="og:image" content="https://nolzenstudio.github.io/diceorbit/feature.png">
+  <link rel="canonical" href="https://nolzenstudio.github.io/diceorbit.html">
+  <link rel="alternate" hreflang="ko" href="https://nolzenstudio.github.io/diceorbit.html">
+  <link rel="alternate" hreflang="en" href="https://nolzenstudio.github.io/diceorbit-en.html">
   <link rel="icon" href="diceorbit/icon.png" type="image/png">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', -apple-system, 'Malgun Gothic', sans-serif; background: #070912; }
-    .glow-cyan { text-shadow: 0 0 12px rgba(34,211,238,.6); }
-    .card { background: rgba(15,23,42,.8); border: 1px solid rgba(34,211,238,.25); }
-    .stars { background-image: radial-gradient(1px 1px at 20% 30%, #fff8, transparent), radial-gradient(1px 1px at 70% 60%, #fff6, transparent), radial-gradient(1px 1px at 40% 80%, #fff5, transparent), radial-gradient(1px 1px at 85% 20%, #fff7, transparent); background-size: 300px 300px; }
-  </style>
+  <link rel="stylesheet" href="diceorbit/site.css">
 </head>
-<body class="text-gray-100 stars">
-  <header class="bg-white shadow-lg">
-    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center py-3">
-      <a href="index.html" class="text-xl sm:text-2xl font-bold text-red-500 flex items-center">
-        <img src="NolZen studio icon H.jpg" alt="놀젠 스튜디오" class="h-8 w-8 sm:h-10 sm:w-10 mr-2 rounded-full shadow-md">놀젠 스튜디오
-      </a>
-      <nav class="flex items-center gap-5 text-gray-700 text-sm sm:text-base">
-        <a href="index.html" class="hover:text-red-500">홈</a>
-        <a href="diceorbit-en.html" class="hover:text-red-500">English</a>
-      </nav>
-    </div>
+<body>
+  <header class="wrap top">
+    <a href="index.html">놀젠 스튜디오</a>
+    <nav><a href="diceorbit-en.html" hreflang="en" lang="en">English</a></nav>
   </header>
-
   <main>
-    <section class="max-w-6xl mx-auto px-4 pt-10 pb-12 text-center">
-      <img src="diceorbit/feature.png" alt="DICE ORBIT" class="mx-auto rounded-xl shadow-2xl w-full max-w-4xl">
-      <p class="mt-8 text-lg sm:text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">탄을 스쳐 리롤 토큰을 모으고, 무기 주사위를 d6에서 d12까지 키우는 레트로 궤도 탄막 로그라이트.</p>
-      <div class="mt-8 flex flex-wrap justify-center gap-4">
-        <span class="px-6 py-3 rounded-full border border-gray-600 text-gray-400 font-semibold cursor-default">Google Play 출시 준비 중</span>
-        <a href="diceorbit-privacy.html" class="px-6 py-3 rounded-full bg-cyan-500 text-gray-900 font-semibold hover:bg-cyan-400 transition">개인정보처리방침</a>
+    <div class="wrap"><img src="diceorbit/feature.png" width="1024" height="500" alt="DICE ORBIT"></div>
+    <section class="wrap intro">
+      <div>
+        <h1>마지막 방주를 새&nbsp;행성까지</h1>
+        <p class="lead">전쟁으로 멸종 위기에 놓인 종족이 마지막 생존자와 배양 태아를 방주에 싣고 떠납니다. 추격대의 탄막이 방주를 덮칩니다. 당신은 방주 둘레 궤도를 도는 마지막 호위기입니다.</p>
       </div>
+      <div><p class="status">Google Play 출시 준비 중</p><p>Android용 무료 게임입니다.</p></div>
     </section>
 
-    <section class="max-w-4xl mx-auto px-4 pb-12">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-4">이야기</h2>
-      <p class="text-gray-300 leading-relaxed text-lg">우주 종족 간 전쟁으로 멸종 위기에 놓인 종족이 마지막 방주에 생존자를 싣고 새 행성을 찾아 떠납니다. 당신은 방주 둘레 궤도를 도는 마지막 호위기입니다.</p>
-    </section>
-
-    <section class="max-w-6xl mx-auto px-4 pb-14">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-6">특징</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">스치는 실력이 운을 고친다</h3>
-          <p class="text-gray-300 leading-relaxed">적 탄을 아슬아슬하게 스치면 그 탄이 사라지고 게이지가 찹니다. 게이지가 차면 리롤 토큰을 얻고, 마음에 들지 않는 주사위 눈을 다시 굴릴 수 있습니다.</p>
+    <section class="log-band">
+      <div class="wrap log-grid">
+        <div>
+          <h2>모선의 이름을 지어 주세요</h2>
+          <p>첫 출항 전에 모선의 이름을 짓습니다. 그 뒤로 판마다 일어난 일이 항해일지 한 편으로 남습니다. 새 섹터에 처음 닿은 날과 행성에 정착한 날도 기록됩니다.</p>
+          <label for="ship">모선 이름</label>
+          <input id="ship" type="text" maxlength="12" value="새벽호" autocomplete="off" spellcheck="false" aria-describedby="ship-hint">
+          <small id="ship-hint">12글자까지. 이 페이지 안에서만 바뀌고 어디에도 보내거나 저장하지 않습니다.</small>
         </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">무기 하나가 주사위 하나</h3>
-          <p class="text-gray-300 leading-relaxed">무기 주사위는 일정 주기마다 자동으로 구르고, 나온 눈이 그 주기의 화력이 됩니다. 기본 탄 · 유도 미사일 · 레이저 · 위성 포대 · 실드, 다섯 계열이 있습니다.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">넓힐까, 키울까</h3>
-          <p class="text-gray-300 leading-relaxed">적을 처치하면 성장 선택이 열립니다. 칸을 넓혀 새 무기를 더하거나, 가진 주사위를 d6 → d8 → d10 → d12 로 키우세요.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">주사위 족보</h3>
-          <p class="text-gray-300 leading-relaxed">굴린 눈이 족보를 이루면 다음 굴림까지 모든 무기가 강해지고, 큰 족보는 화면의 적 탄을 모두 지웁니다.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">엄지 하나로</h3>
-          <p class="text-gray-300 leading-relaxed">궤도 이동과 주사위 튕기기, 조작은 이것뿐입니다. 조준과 발사는 자동입니다.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">광고는 원할 때만</h3>
-          <p class="text-gray-300 leading-relaxed">부활과 보상 2배를 원할 때 직접 골라서 보는 보상형 광고뿐입니다. 주사위 굴림 · 리롤 · 확률은 판매하지 않습니다.</p>
+        <div class="log">
+        <header><span data-ship>새벽호</span> · 항해일 01일째</header>
+        <p><span data-ship>새벽호</span>의 엔진에 불이 붙었다.</p>
+        <p>구간 5, 기함이 모습을 드러냈다.</p>
+        <p>방랑자의 재앙이 어둠 속으로 가라앉았다.</p>
+        <p>이번 항해로 110광년을 더 왔다.</p>
+        <p>지친 얼굴들이 그래도 웃는다.</p>
         </div>
       </div>
     </section>
 
-    <section class="max-w-6xl mx-auto px-4 pb-14">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-2">스크린샷</h2>
-      <p class="text-gray-400 text-sm mb-6">실제 게임 화면입니다. 개발 중인 화면이라 출시판과 조금 다를 수 있습니다.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="diceorbit/ko/07_boss.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/ko/07_boss.png" alt="보스전" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/ko/03_reroll.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/ko/03_reroll.png" alt="리롤 충격파" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/ko/05_bighand.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/ko/05_bighand.png" alt="큰 족보 섬광" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/ko/06_upgrade.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/ko/06_upgrade.png" alt="성장 선택" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/ko/01_main.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/ko/01_main.png" alt="탄막 한가운데" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/ko/08_hangar.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/ko/08_hangar.png" alt="후반 전투" loading="lazy" class="w-full"></a>
+    <section class="wrap voyage">
+      <h2>한 판은 항해 한 구간</h2>
+      <p>섹터 다섯 개를 지나 추격대 기함까지, 한 판에 약 8분이 걸립니다.</p>
+      <ol>
+      <li>
+        <div><h3>버틴 만큼 나아간다</h3><p>오래 버틸수록 방주가 더 많은 광년(LY)을 나아갑니다. 조작은 엄지 하나로 충분합니다. 궤도를 따라 움직이고 주사위를 튕기면, 조준과 발사는 자동입니다.</p></div>
+        <img class="shot" src="diceorbit/ko/01_main.webp" width="1284" height="725" loading="lazy" alt="방주 둘레를 도는 호위기와 적 탄">
+      </li>
+      <li>
+        <div><h3>기함과 맞선다</h3><p>섹터 다섯 개를 지나면 추격대의 기함이 기다립니다. 기함이 나타난 순간도, 쓰러진 순간도 일지에 남습니다.</p></div>
+        <img class="shot" src="diceorbit/ko/08_boss.webp" width="1284" height="725" loading="lazy" alt="추격대 기함과 싸우는 화면">
+      </li>
+      <li>
+        <div><h3>방주를 키운다</h3><p>모은 부품으로 무장고, 장갑, 정비창, 배양실, 회수반을 강화합니다. 배양실은 앱을 꺼 둔 동안에도 최대 12시간까지 태아를 기릅니다. 깨운 승무원을 배치하면 모듈의 효과가 커집니다.</p></div>
+        <img class="shot" src="diceorbit/ko/03_ark.webp" width="1284" height="725" loading="lazy" alt="방주 모듈 강화와 승무원 배치 화면">
+      </li>
+      <li>
+        <div><h3>행성에 정착한다</h3><p>목표 행성에 닿으면 개척지를 세웁니다. 방주 강화는 처음으로 돌아가지만 유산과 해금한 장비는 남습니다. 다음 세대의 방주는 더 빨리 자라 더 먼 별로 향합니다.</p></div>
+        <img src="diceorbit/planet.webp" width="200" height="180" loading="lazy" alt="" class="planet">
+      </li>
+      </ol>
+    </section>
+
+    <section class="wrap fight">
+      <h2>스치는 실력이 운을 고친다</h2>
+      <p>무기 하나가 주사위 하나입니다. 무기 주사위는 12초마다 자동으로 구르고, 나온 눈이 화력이 됩니다.</p>
+      <div>
+      <article>
+        <img class="shot" src="diceorbit/ko/04_graze.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>스치면 탄이 사라진다</h3><p>적 탄을 아슬아슬하게 스치면 탄이 사라지고 게이지가 찹니다. 게이지가 차면 리롤 토큰을 얻습니다.</p>
+      </article>
+      <article>
+        <img class="shot" src="diceorbit/ko/05_reroll.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>마음에 안 들면 다시 굴린다</h3><p>토큰을 써서 주사위를 다시 굴립니다. 그 순간 충격파가 호위기 주변의 탄을 지웁니다.</p>
+      </article>
+      <article>
+        <img class="shot" src="diceorbit/ko/06_bighand.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>족보가 맞으면 강해진다</h3><p>굴린 눈이 족보를 이루면 다음 롤까지 모든 무기가 강해집니다. 큰 족보는 화면의 적 탄을 모두 지웁니다.</p>
+      </article>
+      <article>
+        <img class="shot" src="diceorbit/ko/07_upgrade.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>넓힐까, 키울까</h3><p>적을 처치하면 성장 선택이 열립니다. 새 칸에 무기를 더하거나, 주사위를 d6에서 d8, d10, d12로 키웁니다.</p>
+      </article>
       </div>
     </section>
 
-    <section class="max-w-4xl mx-auto px-4 pb-16">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-4">게임 정보</h2>
-      <div class="card rounded-xl px-6 py-2">
-        <table class="w-full">
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">장르</th><td class="py-3 text-gray-200">궤도 탄막 슈팅 로그라이트</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">플랫폼</th><td class="py-3 text-gray-200">Android</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">가격</th><td class="py-3 text-gray-200">무료 (보상형 광고 · 인앱 구매 포함)</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">언어</th><td class="py-3 text-gray-200">한국어 · 영어</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">대상 연령</th><td class="py-3 text-gray-200">만 13세 이상</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">개발</th><td class="py-3 text-gray-200">nolzen (놀젠 스튜디오)</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">문의</th><td class="py-3"><a href="mailto:nolzenstudio@gmail.com" class="text-amber-300 hover:underline">nolzenstudio@gmail.com</a></td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">개인정보처리방침</th><td class="py-3"><a href="diceorbit-privacy.html" class="text-amber-300 hover:underline">개인정보처리방침</a></td></tr>
-        </table>
+    <section class="film">
+      <div class="wrap">
+        <h2>15초 영상</h2>
+        <p>영상 속 자막은 영어입니다.</p>
+        <a class="trailer" href="https://youtu.be/dg7YejlwGow" rel="noopener noreferrer">
+          <img src="diceorbit/trailer.webp" width="1280" height="720" loading="lazy" alt="">
+          <span>유튜브에서 영상 보기</span>
+        </a>
       </div>
+    </section>
+
+    <section class="wrap facts">
+      <h2>게임 정보</h2>
+      <dl>
+      <dt>장르</dt><dd>궤도 탄막 슈팅 로그라이트</dd>
+      <dt>플랫폼</dt><dd>Android</dd>
+      <dt>가격</dt><dd>무료 (보상형 광고, 인앱 구매 포함)</dd>
+      <dt>광고</dt><dd>부활, 부품 2배, 복귀 배양 2배를 원할 때 직접 골라서 보는 보상형 광고만 있습니다.</dd>
+      <dt>인앱 구매</dt><dd>광고 제거와 꾸미기 스킨 세트뿐입니다. 스킨은 성능에 영향을 주지 않으며, 주사위 굴림과 리롤, 확률은 판매하지 않습니다.</dd>
+      <dt>언어</dt><dd>한국어, 영어, 일본어, 스페인어(중남미), 포르투갈어(브라질), 중국어 번체</dd>
+      <dt>저장</dt><dd>Google Play 게임즈에 로그인하면 업적을 모으고 다른 기기에서 이어 할 수 있습니다.</dd>
+      <dt>대상 연령</dt><dd>만 13세 이상</dd>
+      <dt>개발</dt><dd>nolzen (놀젠 스튜디오)</dd>
+      <dt>문의</dt><dd><a href="mailto:nolzenstudio@gmail.com">nolzenstudio@gmail.com</a></dd>
+      </dl>
     </section>
   </main>
-
-  <footer class="bg-gray-900 text-gray-400 py-10">
-    <div class="max-w-6xl mx-auto px-4 text-center">
-      <p class="text-sm mb-2"><a href="diceorbit-privacy.html" class="text-gray-400 hover:text-white underline">DICE ORBIT 개인정보처리방침</a> | 사업자등록번호 : 213-12-99626 | 통신판매업 신고번호 : 2025-제주일도2-0029</p>
-      <p class="text-sm mb-2">주소: 제주도 제주시 고마로 9길 4</p>
-      <p class="text-lg font-semibold text-gray-300">&copy; 2026 NolzenStudio. All rights reserved.</p>
-    </div>
+  <footer class="wrap foot">
+    <p><a href="diceorbit-privacy.html">개인정보처리방침</a></p>
+    <p>사업자등록번호 213-12-99626, 통신판매업 신고번호 2025-제주일도2-0029<br>제주도 제주시 고마로 9길 4</p>
+    <p>&copy; 2026 NolzenStudio. All rights reserved.</p>
   </footer>
+  <script>
+    (function () {
+      var input = document.getElementById('ship'), names = document.querySelectorAll('[data-ship]');
+      input.addEventListener('input', function () {
+        var name = input.value.trim() || input.defaultValue;
+        names.forEach(function (el) { el.textContent = name; });
+      });
+    })();
+  </script>
 </body>
 </html>

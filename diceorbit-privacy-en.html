@@ -18,6 +18,17 @@
         table { width: 100%; border-collapse: collapse; margin: 12px 0; }
         th, td { border: 1px solid #ddd; padding: 10px 12px; font-size: 14px; text-align: left; vertical-align: top; }
         th { background: #f5f5f5; font-weight: 600; }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .container { padding: 24px 20px; border-radius: 0; box-shadow: none; }
+            .lang { float: none; margin-bottom: 16px; }
+            table, tbody, tr, td { display: block; }
+            tr:first-child { display: none; }
+            tr { border: 1px solid #ddd; margin-bottom: 12px; padding: 10px 12px; }
+            td { border: 0; padding: 0 0 6px; overflow-wrap: anywhere; }
+            td:first-child { font-weight: 600; }
+            td[data-label]::before { content: attr(data-label); display: block; color: #666; font-size: 13px; }
+        }
     </style>
 </head>
 <body>
@@ -25,69 +36,91 @@
 
 <p class="lang"><a href="diceorbit-en.html">About DICE ORBIT</a> | <a href="diceorbit-privacy.html">한국어</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">DICE ORBIT | nolzen | Effective: December 7, 2026</p>
+<p class="meta">DICE ORBIT | nolzen | Effective: December 23, 2026</p>
 
 <p>nolzen ("the developer") operates <strong>DICE ORBIT</strong> ("the app", Google Play package com.nolzen.Planetary). This policy explains what information the app collects, how it is used, and what you can turn off or request.</p>
 
 <h2>1. Information We Collect</h2>
-<p>The app does not collect your name, email address, phone number, location, photos, or contacts, and there is no account sign-up. The following Google services process information within the app.</p>
+<p>The app does not ask for or collect your real name, email address, phone number, precise location, photos, or contacts, and it has no account sign-up of its own. The following Google services process information within the app.</p>
 
 <table>
     <tr><th>Service</th><th>Information processed</th><th>Purpose</th></tr>
-    <tr><td>Google AdMob</td><td>Advertising ID, device information, IP address, ad consent status</td><td>Showing rewarded ads, measuring ad performance, preventing invalid traffic</td></tr>
-    <tr><td>Google Analytics for Firebase</td><td>Gameplay events (run start and end, sector reached, play time, kills, upgrade choices, ad offers and results, shop visits, whether a purchase succeeded or was cancelled), app version, game language, app instance ID, device model and OS version, approximate country</td><td>Tuning difficulty and balance, finding errors and drop-off points</td></tr>
-    <tr><td>Google Play Games Services</td><td>Play Games profile (display name and player ID), score, and run details stored with the score (dice build, sector reached, whether the run was cleared, country code)</td><td>Online leaderboard</td></tr>
-    <tr><td>Google Play Billing</td><td>Purchase history, transaction ID</td><td>Processing and restoring in-app purchases</td></tr>
+    <tr><td>Google AdMob</td><td data-label="Information processed">Advertising ID, device information, IP address, ad consent status</td><td data-label="Purpose">Showing rewarded ads, measuring ad performance, preventing invalid traffic</td></tr>
+    <tr><td>Google Analytics for Firebase</td><td data-label="Information processed">Gameplay events (run start and end, sector reached, play time, kills, upgrade choices, ad offers and results, shop visits, whether a purchase succeeded or was cancelled), app version, game language, app instance ID, device model and OS version, approximate country</td><td data-label="Purpose">Tuning difficulty and balance, finding errors and drop-off points</td></tr>
+    <tr><td>Google Play Games Services</td><td data-label="Information processed">Play Games sign-in status, unlocked achievements, and your saved game (progress, unlocks, ship log, the ship name you chose, settings, a copy of purchase status)</td><td data-label="Purpose">Achievements, and continuing on another device with the same account</td></tr>
+    <tr><td>Google Play Billing</td><td data-label="Information processed">Purchase history, transaction ID</td><td data-label="Purpose">Processing and restoring in-app purchases</td></tr>
 </table>
 
 <ul>
     <li>Analytics events never include the advertising ID, purchase amounts, or receipts.</li>
-    <li>The leaderboard country code comes from your device's region setting, not from location data or your IP address.</li>
+    <li>You can choose any ship name. We recommend not using personal information such as your real name.</li>
 </ul>
 
 <h2>2. Your Choices</h2>
 <ul>
     <li><strong>Turn off analytics</strong>: choose "DATA: OFF" in the in-game settings and no further analytics events are sent. You can turn it back on at any time.</li>
-    <li><strong>Consent (EEA, UK, Switzerland and similar regions)</strong>: where consent is required, a Google consent screen appears on first launch. If you do not consent, no analytics events are sent and ads are shown without personalization.</li>
-    <li><strong>Hide your flag</strong>: turn off the flag option in settings and no country code is attached to your leaderboard scores.</li>
-    <li><strong>Leaderboard</strong>: you can play without signing in to Play Games; your scores are then not uploaded.</li>
+    <li><strong>Giving and withdrawing consent (EEA, UK, Switzerland and similar regions)</strong>: where consent is required, a Google consent screen appears on first launch. No analytics events are sent before you consent. You can play the game without consenting; ads may then be limited and non-personalized, or may not appear. You can withdraw consent at any time in Settings &gt; Privacy &gt; Change Consent.</li>
+    <li><strong>Request deletion</strong>: Settings &gt; Privacy &gt; Delete My Data prepares an email containing the analytics ID we need to find your data (version 2.0.9 and later).</li>
+    <li><strong>Play Games</strong>: you can play without signing in. Achievements and cloud saves are then not used.</li>
     <li><strong>Personalized ads</strong>: you can reset or delete your advertising ID in Android Settings &gt; Google &gt; Ads.</li>
     <li><strong>Remove Ads</strong>: buying the "Remove Ads" in-app product lets you receive rewards without watching ads.</li>
 </ul>
 
-<h2>3. Information Stored on Your Device</h2>
-<p>Game progress (unlocks, high scores, settings, a copy of purchase status) is stored only in the app's private folder on your device and is not sent to the developer. The developer does not run its own servers. Uninstalling the app deletes this information.</p>
+<h2>3. Where Your Progress Is Stored</h2>
+<p>Game progress is stored in the app's private folder on your device. If you sign in to Play Games, the same content is also uploaded to the Play Games storage of your Google account. If Android backup is on, it may be included in your Google account backup. The developer does not run its own servers.</p>
 
 <h2>4. Sharing and International Transfer</h2>
-<p>The developer does not sell your information or hand it to third parties directly. The information in section 1 is processed by Google LLC and may be stored on Google servers, including servers outside your country such as in the United States. Google's processing is governed by:</p>
+<p>The developer does not sell your information. The information in section 1 is processed by Google and may be stored on Google servers, including servers outside your country such as in the United States. For ads, Google and the advertising partners listed on the consent screen receive information. For transfers out of the EEA, UK and Switzerland, Google relies on the Data Privacy Framework (DPF), adequacy decisions, and Standard Contractual Clauses (SCCs). The developer is located in the Republic of Korea, which has an adequacy decision from the European Commission. See also:</p>
 <ul>
     <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
     <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses information from apps that use its services</a></li>
     <li><a href="https://firebase.google.com/support/privacy" target="_blank">Privacy and Security in Firebase</a></li>
+    <li><a href="https://policies.google.com/privacy/frameworks" target="_blank">Google's legal frameworks for data transfers</a></li>
 </ul>
 
 <h2>5. Retention</h2>
 <ul>
     <li>Analytics events: deleted after at most 14 months, according to the Google Analytics retention setting.</li>
-    <li>Leaderboard scores: kept by Play Games Services; you can manage them in your Play Games settings.</li>
+    <li>Achievements and cloud saves: until you delete them in Play Games. They remain after you uninstall the app.</li>
+    <li>Ad and purchase information: according to Google's policies.</li>
+    <li>Emails you send us: used only to answer your request and to confirm it was handled.</li>
     <li>On-device information: until you uninstall the app.</li>
 </ul>
 
 <h2>6. Children</h2>
 <p>The app is intended for users aged 13 and older. We do not knowingly collect information from children under 13, and if we learn that such information has been collected, we delete it promptly.</p>
+<p>In regions where consent is required, such as the EEA, the UK and Switzerland, the app asks whether you are 16 or older before showing the consent screen (version 2.0.9 and later). If you answer that you are under 16, no consent screen is shown, no analytics events are sent, and ad requests are marked as under the age of consent, which turns off personalized ads. We do not ask for your date of birth, and your answer is stored only on your device. If you chose the wrong answer, you can correct it in Settings &gt; Privacy &gt; Change Consent.</p>
 
 <h2>7. Your Rights</h2>
 <ul>
-    <li>You can ask to access, correct, delete, or stop the processing of information handled by the app by emailing us below. When asking to delete analytics data, including the request date and your device model helps us find it.</li>
+    <li>You can ask to access, correct, delete, or stop the processing of information handled by the app by emailing us below, free of charge.</li>
+    <li>Analytics data contains no name or email address, so we need your analytics ID to find it. Settings &gt; Privacy &gt; Delete My Data fills it in for you. Uninstalling the app removes this ID, so please send the request first.</li>
     <li>Refunds for in-app purchases follow the Google Play refund policy.</li>
 </ul>
 
-<h2>8. Changes to This Policy</h2>
+<h2 id="gdpr">8. Users in the EEA, UK and Switzerland (GDPR)</h2>
+<p>The following also applies to users in these regions. The controller is nolzen (business name: 놀젠 스튜디오, "nolzen studio"; representative: 김현욱, Kim Hyun Wook; address: 4 Gomaro 9-gil, Jeju-si, Jeju-do, Republic of Korea); see section 10 for our email address. For advertising data, Google is also an independent controller.</p>
+<table>
+    <tr><th>Processing</th><th>Legal basis</th></tr>
+    <tr><td>Analytics events</td><td data-label="Legal basis">Consent (GDPR Art. 6(1)(a))</td></tr>
+    <tr><td>Showing and measuring ads</td><td data-label="Legal basis">Consent (Art. 6(1)(a)). Purposes listed separately on the consent screen follow the basis shown there</td></tr>
+    <tr><td>Achievements, cloud saves, in-app purchases</td><td data-label="Legal basis">Providing features you choose to use (Art. 6(1)(b))</td></tr>
+    <tr><td>Handling your rights requests</td><td data-label="Legal basis">Legal obligation (Art. 6(1)(c))</td></tr>
+</table>
+<ul>
+    <li><strong>Rights</strong>: you can request access and a copy, correction, deletion, restriction, and portability, object to processing, and withdraw consent. Withdrawal does not affect processing that took place before it.</li>
+    <li><strong>Response time</strong>: we answer within one month. For complex or numerous requests this can be extended by up to two more months, and we will tell you why within the first month.</li>
+    <li><strong>Complaints</strong>: you can complain to the data protection authority in your country.</li>
+    <li><strong>No obligation</strong>: you do not have to provide analytics or advertising data, and you can play without it.</li>
+    <li><strong>Automated decisions</strong>: we do not make automated decisions that have legal or similarly significant effects on you.</li>
+</ul>
+
+<h2>9. Changes to This Policy</h2>
 <p>If the information collected or the services used change, we will update this page and its effective date. Significant changes will also be mentioned in the app's update notes.</p>
 
-<h2>9. Contact</h2>
+<h2>10. Contact</h2>
 <ul>
-    <li><strong>Developer</strong>: nolzen</li>
+    <li><strong>Developer</strong>: nolzen (business name: 놀젠 스튜디오, "nolzen studio"; representative: 김현욱, Kim Hyun Wook)</li>
     <li><strong>Email</strong>: nolzenstudio@gmail.com</li>
 </ul>
 

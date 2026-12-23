@@ -4,114 +4,140 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DICE ORBIT - NolzenStudio</title>
-  <meta name="description" content="Graze bullets to earn reroll tokens and grow your weapon dice from d6 to d12. A retro orbital bullet-hell roguelite.">
+  <meta name="description" content="A dice shmup: graze bullets, reroll, and escort the last ark to a new world.">
+  <meta name="theme-color" content="#05060f">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="DICE ORBIT">
-  <meta property="og:description" content="Graze bullets to earn reroll tokens and grow your weapon dice from d6 to d12. A retro orbital bullet-hell roguelite.">
+  <meta property="og:description" content="A dice shmup: graze bullets, reroll, and escort the last ark to a new world.">
+  <meta property="og:url" content="https://nolzenstudio.github.io/diceorbit-en.html">
   <meta property="og:image" content="https://nolzenstudio.github.io/diceorbit/feature.png">
+  <link rel="canonical" href="https://nolzenstudio.github.io/diceorbit-en.html">
+  <link rel="alternate" hreflang="ko" href="https://nolzenstudio.github.io/diceorbit.html">
+  <link rel="alternate" hreflang="en" href="https://nolzenstudio.github.io/diceorbit-en.html">
   <link rel="icon" href="diceorbit/icon.png" type="image/png">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', -apple-system, 'Malgun Gothic', sans-serif; background: #070912; }
-    .glow-cyan { text-shadow: 0 0 12px rgba(34,211,238,.6); }
-    .card { background: rgba(15,23,42,.8); border: 1px solid rgba(34,211,238,.25); }
-    .stars { background-image: radial-gradient(1px 1px at 20% 30%, #fff8, transparent), radial-gradient(1px 1px at 70% 60%, #fff6, transparent), radial-gradient(1px 1px at 40% 80%, #fff5, transparent), radial-gradient(1px 1px at 85% 20%, #fff7, transparent); background-size: 300px 300px; }
-  </style>
+  <link rel="stylesheet" href="diceorbit/site.css">
 </head>
-<body class="text-gray-100 stars">
-  <header class="bg-white shadow-lg">
-    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center py-3">
-      <a href="index.html" class="text-xl sm:text-2xl font-bold text-red-500 flex items-center">
-        <img src="NolZen studio icon H.jpg" alt="NolzenStudio" class="h-8 w-8 sm:h-10 sm:w-10 mr-2 rounded-full shadow-md">NolzenStudio
-      </a>
-      <nav class="flex items-center gap-5 text-gray-700 text-sm sm:text-base">
-        <a href="index.html" class="hover:text-red-500">Home</a>
-        <a href="diceorbit.html" class="hover:text-red-500">한국어</a>
-      </nav>
-    </div>
+<body>
+  <header class="wrap top">
+    <a href="index.html">NolzenStudio</a>
+    <nav><a href="diceorbit.html" hreflang="ko" lang="ko">한국어</a></nav>
   </header>
-
   <main>
-    <section class="max-w-6xl mx-auto px-4 pt-10 pb-12 text-center">
-      <img src="diceorbit/feature.png" alt="DICE ORBIT" class="mx-auto rounded-xl shadow-2xl w-full max-w-4xl">
-      <p class="mt-8 text-lg sm:text-xl text-gray-200 max-w-3xl mx-auto leading-relaxed">Graze bullets to earn reroll tokens and grow your weapon dice from d6 to d12. A retro orbital bullet-hell roguelite.</p>
-      <div class="mt-8 flex flex-wrap justify-center gap-4">
-        <span class="px-6 py-3 rounded-full border border-gray-600 text-gray-400 font-semibold cursor-default">Coming soon to Google Play</span>
-        <a href="diceorbit-privacy-en.html" class="px-6 py-3 rounded-full bg-cyan-500 text-gray-900 font-semibold hover:bg-cyan-400 transition">Privacy Policy</a>
+    <div class="wrap"><img src="diceorbit/feature.png" width="1024" height="500" alt="DICE ORBIT"></div>
+    <section class="wrap intro">
+      <div>
+        <h1>Escort the last ark to a new world</h1>
+        <p class="lead">Driven to the edge of extinction by war, a species loads its last survivors and incubating embryos onto an ark. A pursuing fleet buries the ark in bullets. You fly the last escort, circling it in orbit.</p>
       </div>
+      <div><p class="status">Coming soon to Google Play</p><p>A free game for Android.</p></div>
     </section>
 
-    <section class="max-w-4xl mx-auto px-4 pb-12">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-4">Story</h2>
-      <p class="text-gray-300 leading-relaxed text-lg">Driven to the edge of extinction by an interstellar war, a species loads its last survivors onto an ark and sets out to find a new world. You fly the last escort, circling the ark in orbit.</p>
-    </section>
-
-    <section class="max-w-6xl mx-auto px-4 pb-14">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-6">Features</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">Skill fixes luck</h3>
-          <p class="text-gray-300 leading-relaxed">Graze enemy bullets without getting hit and they vanish as your gauge fills. A full gauge gives you a reroll token to re-roll any die you do not like.</p>
+    <section class="log-band">
+      <div class="wrap log-grid">
+        <div>
+          <h2>Name your ship</h2>
+          <p>You name your ship before your first launch. After that, every run becomes one entry in its log. The day you first reach a new sector and the day you settle a planet are recorded too.</p>
+          <label for="ship">Ship name</label>
+          <input id="ship" type="text" maxlength="12" value="Dawn" autocomplete="off" spellcheck="false" aria-describedby="ship-hint">
+          <small id="ship-hint">Up to 12 characters. It only changes this page and is not sent or saved anywhere.</small>
         </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">One weapon, one die</h3>
-          <p class="text-gray-300 leading-relaxed">Weapon dice roll automatically on a fixed cycle, and the face sets that cycle's firepower. Five families: shot, homing missile, beam, satellite turret and shield.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">Widen or grow</h3>
-          <p class="text-gray-300 leading-relaxed">Kills open upgrade choices. Add a slot for a new weapon, or grow a die you own from d6 to d8, d10 and d12.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">Dice hands</h3>
-          <p class="text-gray-300 leading-relaxed">When your faces form a hand, every weapon is stronger until the next roll, and big hands wipe every enemy bullet off the screen.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">One thumb</h3>
-          <p class="text-gray-300 leading-relaxed">Move along the orbit and flick dice. That is all; aiming and firing are automatic.</p>
-        </div>
-        <div class="card p-6 rounded-xl">
-          <h3 class="text-lg font-bold text-amber-300 mb-2">Ads only when you choose</h3>
-          <p class="text-gray-300 leading-relaxed">The only ads are rewarded ads you pick for a revive or double rewards. Rolls, rerolls and odds are never for sale.</p>
+        <div class="log">
+        <header><span data-ship>Dawn</span> · DAY 01</header>
+        <p><span data-ship>Dawn</span>'s engines flared to life.</p>
+        <p>Leg 5: the flagship revealed itself.</p>
+        <p>Wanderer's Bane sank into the dark.</p>
+        <p>This voyage carried us 110 light-years on.</p>
+        <p>Tired faces, but still smiling.</p>
         </div>
       </div>
     </section>
 
-    <section class="max-w-6xl mx-auto px-4 pb-14">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-2">Screenshots</h2>
-      <p class="text-gray-400 text-sm mb-6">Actual gameplay. The game is still in development, so the release may look slightly different.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        <a href="diceorbit/en/07_boss.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/en/07_boss.png" alt="Boss fight" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/en/03_reroll.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/en/03_reroll.png" alt="Reroll shockwave" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/en/05_bighand.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/en/05_bighand.png" alt="Big hand flash" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/en/06_upgrade.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/en/06_upgrade.png" alt="Upgrade choice" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/en/01_main.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/en/01_main.png" alt="Inside the bullet storm" loading="lazy" class="w-full"></a>
-        <a href="diceorbit/en/08_hangar.png" target="_blank" class="block rounded-lg overflow-hidden border border-cyan-900 hover:border-cyan-400 transition"><img src="diceorbit/en/08_hangar.png" alt="Late-game battle" loading="lazy" class="w-full"></a>
+    <section class="wrap voyage">
+      <h2>Each run is one leg of the voyage</h2>
+      <p>Cross five sectors to reach the pursuing flagship. A run takes about 8 minutes.</p>
+      <ol>
+      <li>
+        <div><h3>Hold out to travel farther</h3><p>The longer you last, the more light-years (LY) the ark travels. One thumb is enough: move along your orbit and flick dice. Aiming and firing are automatic.</p></div>
+        <img class="shot" src="diceorbit/en/01_main.webp" width="1284" height="725" loading="lazy" alt="The escort circling the ark among enemy bullets">
+      </li>
+      <li>
+        <div><h3>Face the flagship</h3><p>Past the fifth sector, the flagship of the pursuing fleet is waiting. Your log records when it appears and when it falls.</p></div>
+        <img class="shot" src="diceorbit/en/08_boss.webp" width="1284" height="725" loading="lazy" alt="A battle with the pursuing flagship">
+      </li>
+      <li>
+        <div><h3>Grow the ark</h3><p>Spend the parts you earn on the Armory, Armor, Dock, Incubator and Salvage modules. The Incubator keeps growing embryos for up to 12 hours while the app is closed. Wake them as crew and assign them to make modules stronger.</p></div>
+        <img class="shot" src="diceorbit/en/03_ark.webp" width="1284" height="725" loading="lazy" alt="The ark screen with module upgrades and crew">
+      </li>
+      <li>
+        <div><h3>Settle a planet</h3><p>Reach the target planet and settle it. The ark's upgrades reset, but your Legacy and unlocked gear stay. The next generation grows faster and heads for a farther star.</p></div>
+        <img src="diceorbit/planet.webp" width="200" height="180" loading="lazy" alt="" class="planet">
+      </li>
+      </ol>
+    </section>
+
+    <section class="wrap fight">
+      <h2>Graze to fix your luck</h2>
+      <p>Every weapon is a die. Your weapon dice roll automatically every 12 seconds, and the result sets your firepower.</p>
+      <div>
+      <article>
+        <img class="shot" src="diceorbit/en/04_graze.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>Skim bullets to erase them</h3><p>Skim past enemy bullets and they vanish while your gauge fills. A full gauge gives you a reroll token.</p>
+      </article>
+      <article>
+        <img class="shot" src="diceorbit/en/05_reroll.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>Bad roll? Roll again</h3><p>Spend a token to roll a die again. The reroll releases a shockwave that clears bullets around your ship.</p>
+      </article>
+      <article>
+        <img class="shot" src="diceorbit/en/06_bighand.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>Land a combo</h3><p>When your roll forms a combo, every weapon gets stronger until the next roll. Big combos wipe every enemy bullet off the screen.</p>
+      </article>
+      <article>
+        <img class="shot" src="diceorbit/en/07_upgrade.webp" width="1284" height="725" loading="lazy" alt="">
+        <h3>Widen or grow</h3><p>Defeat enemies to unlock an upgrade choice. Open a slot for another weapon, or grow a die from d6 to d8, d10 and d12.</p>
+      </article>
       </div>
     </section>
 
-    <section class="max-w-4xl mx-auto px-4 pb-16">
-      <h2 class="text-2xl sm:text-3xl font-bold text-cyan-300 glow-cyan mb-4">Game Info</h2>
-      <div class="card rounded-xl px-6 py-2">
-        <table class="w-full">
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Genre</th><td class="py-3 text-gray-200">Orbital bullet-hell shooter roguelite</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Platform</th><td class="py-3 text-gray-200">Android</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Price</th><td class="py-3 text-gray-200">Free (rewarded ads and in-app purchases)</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Languages</th><td class="py-3 text-gray-200">Korean, English</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Age</th><td class="py-3 text-gray-200">13+</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Developer</th><td class="py-3 text-gray-200">nolzen (NolzenStudio)</td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Contact</th><td class="py-3"><a href="mailto:nolzenstudio@gmail.com" class="text-amber-300 hover:underline">nolzenstudio@gmail.com</a></td></tr>
-          <tr><th class="py-3 pr-6 text-left text-cyan-300 font-semibold whitespace-nowrap align-top">Privacy Policy</th><td class="py-3"><a href="diceorbit-privacy-en.html" class="text-amber-300 hover:underline">Privacy Policy</a></td></tr>
-        </table>
+    <section class="film">
+      <div class="wrap">
+        <h2>15-second trailer</h2>
+        
+        <a class="trailer" href="https://youtu.be/dg7YejlwGow" rel="noopener noreferrer">
+          <img src="diceorbit/trailer.webp" width="1280" height="720" loading="lazy" alt="">
+          <span>Watch the trailer on YouTube</span>
+        </a>
       </div>
+    </section>
+
+    <section class="wrap facts">
+      <h2>Game info</h2>
+      <dl>
+      <dt>Genre</dt><dd>Orbital bullet-hell roguelite</dd>
+      <dt>Platform</dt><dd>Android</dd>
+      <dt>Price</dt><dd>Free (rewarded ads and in-app purchases)</dd>
+      <dt>Ads</dt><dd>Only optional rewarded ads: a revive, double parts, or double incubation when you return.</dd>
+      <dt>In-app purchases</dt><dd>Ad removal and cosmetic skin sets only. Skins do not affect gameplay. Dice rolls, rerolls and odds are never for sale.</dd>
+      <dt>Languages</dt><dd>English, Korean, Japanese, Spanish (Latin America), Portuguese (Brazil), Traditional Chinese</dd>
+      <dt>Saves</dt><dd>Sign in to Google Play Games to earn achievements and continue on another device.</dd>
+      <dt>Age</dt><dd>13 and older</dd>
+      <dt>Developer</dt><dd>nolzen (NolzenStudio)</dd>
+      <dt>Contact</dt><dd><a href="mailto:nolzenstudio@gmail.com">nolzenstudio@gmail.com</a></dd>
+      </dl>
     </section>
   </main>
-
-  <footer class="bg-gray-900 text-gray-400 py-10">
-    <div class="max-w-6xl mx-auto px-4 text-center">
-      <p class="text-sm mb-2"><a href="diceorbit-privacy-en.html" class="text-gray-400 hover:text-white underline">DICE ORBIT Privacy Policy</a> | Business registration no. 213-12-99626 | Mail-order business no. 2025-제주일도2-0029</p>
-      <p class="text-sm mb-2">Address: 4, Gomaro 9-gil, Jeju-si, Jeju-do, Republic of Korea</p>
-      <p class="text-lg font-semibold text-gray-300">&copy; 2026 NolzenStudio. All rights reserved.</p>
-    </div>
+  <footer class="wrap foot">
+    <p><a href="diceorbit-privacy-en.html">Privacy policy</a></p>
+    <p>Business registration no. 213-12-99626, mail-order sales registration no. 2025-제주일도2-0029<br>4 Gomaro 9-gil, Jeju-si, Jeju-do, Republic of Korea</p>
+    <p>&copy; 2026 NolzenStudio. All rights reserved.</p>
   </footer>
+  <script>
+    (function () {
+      var input = document.getElementById('ship'), names = document.querySelectorAll('[data-ship]');
+      input.addEventListener('input', function () {
+        var name = input.value.trim() || input.defaultValue;
+        names.forEach(function (el) { el.textContent = name; });
+      });
+    })();
+  </script>
 </body>
 </html>

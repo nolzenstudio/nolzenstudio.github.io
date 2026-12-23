@@ -1,0 +1,71 @@
+@font-face { font-family: "Galmuri11"; src: url("galmuri11-subset.woff") format("woff"); font-display: swap; }
+:root {
+  --void: #05060f; --hull: #0d1030; --cyan: #58eefa; --amber: #ffd45c;
+  --text: #dfe3f7; --dim: #a3a9cc;
+  --pixel: "Galmuri11", "Malgun Gothic", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--void); color: var(--text); font: 17px/1.75 -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: break-word; }
+img { display: block; width: 100%; height: auto; }
+a { color: var(--cyan); text-underline-offset: 4px; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+h1, h2, h3 { font-family: var(--pixel); font-weight: 400; line-height: 1.35; text-wrap: balance; }
+h1 { font-size: 48px; color: var(--amber); }
+h2 { font-size: 36px; color: var(--text); margin-bottom: 16px; }
+h3 { font-size: 24px; color: var(--amber); margin-bottom: 8px; }
+p { max-width: 38em; }
+.wrap { max-width: 1088px; margin: 0 auto; padding: 0 32px; }
+.top { display: flex; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
+.top nav { display: flex; gap: 24px; }
+.top a { color: var(--text); }
+.intro { display: grid; grid-template-columns: 3fr 2fr; gap: 16px 64px; align-items: end; padding-top: 32px; padding-bottom: 112px; }
+.intro .status { color: var(--cyan); font-family: var(--pixel); font-size: 24px; line-height: 1.5; }
+.intro .lead { margin-top: 16px; }
+
+/* 모선 이름과 항해일지 */
+.log-band { background: var(--hull); padding: 96px 0; }
+.log-grid { display: grid; grid-template-columns: 2fr 3fr; gap: 64px; align-items: center; }
+.log-grid label { display: block; margin: 32px 0 8px; font-weight: 600; }
+.log-grid input { width: 100%; max-width: 320px; padding: 12px 16px; font: 24px/1.5 var(--pixel); color: var(--amber); background: var(--void); border: 2px solid var(--amber); border-radius: 0; }
+.log-grid small { display: block; margin-top: 8px; color: var(--dim); font-size: 14px; }
+.log { background: var(--void); border: 2px solid var(--cyan); padding: 40px; font: 24px/1.75 var(--pixel); }
+.log header { color: var(--cyan); border-bottom: 2px solid #2a7f88; padding-bottom: 12px; margin-bottom: 16px; }
+.log p { max-width: none; overflow-wrap: anywhere; }
+
+/* 항로: 특징 그림의 점선 항로를 그대로 잇는다 */
+.voyage { padding-top: 112px; padding-bottom: 80px; }
+.voyage ol { list-style: none; margin-top: 48px; }
+.voyage li { position: relative; display: grid; grid-template-columns: 2fr 3fr; gap: 48px; align-items: center; padding: 0 0 72px 56px; }
+.voyage li::before { content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 6px; background: repeating-linear-gradient(var(--cyan) 0 6px, transparent 6px 20px); opacity: .55; }
+.voyage li:last-child { padding-bottom: 0; }
+.shot { border: 1px solid #2a7f88; }
+.fight { padding-top: 32px; padding-bottom: 112px; }
+.fight div { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 40px; margin-top: 40px; }
+.fight h3 { margin-top: 20px; }
+.film { background: var(--hull); padding: 96px 0; }
+.trailer { display: block; margin-top: 32px; }
+.trailer img { border: 2px solid var(--cyan); }
+.trailer span { display: inline-block; margin-top: 16px; font: 24px/1.5 var(--pixel); }
+.facts { padding-top: 112px; padding-bottom: 112px; }
+.facts dl { display: grid; grid-template-columns: max-content 1fr; gap: 12px 48px; margin-top: 32px; }
+.facts dt { color: var(--dim); }
+.facts dd { overflow-wrap: anywhere; }
+.foot { border-top: 1px solid #262b57; padding-top: 32px; padding-bottom: 48px; color: var(--dim); font-size: 14px; }
+.foot p { max-width: none; }
+@media (max-width: 760px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  h1 { font-size: 36px; } h2 { font-size: 24px; }
+  .intro, .log-grid, .voyage li, .fight div { grid-template-columns: 1fr; }
+  .intro { padding-top: 24px; padding-bottom: 64px; }
+  .log-grid { gap: 32px; }
+  .log-band, .film { padding: 64px 0; }
+  .log { padding: 20px; font-size: 18px; }
+  .voyage, .facts { padding-top: 64px; }
+  .voyage li { gap: 20px; padding: 0 0 56px 32px; }
+  .fight, .facts { padding-bottom: 64px; }
+  .facts dl { grid-template-columns: 1fr; gap: 0; }
+  .facts dd { margin-bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.voyage .planet { width: 200px; }
