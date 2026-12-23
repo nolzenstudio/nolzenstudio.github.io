@@ -28,7 +28,7 @@ h3 { font-size: 20px; font-weight: 600; }
 .top nav .cta { background: var(--ink); color: #fff; padding: 8px 20px; }
 
 /* 원판: 고른 조각이 로고처럼 바깥으로 빠져나온다 */
-.hero { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "say wheel" "panels wheel"; grid-template-rows: auto 1fr; gap: 32px 48px; padding-top: 32px; padding-bottom: 96px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "say wheel" "panels wheel"; grid-template-rows: auto 1fr; gap: 32px 48px; padding-top: 72px; padding-bottom: 96px; }
 .say { grid-area: say; }
 .say p { margin-top: 20px; max-width: 32em; }
 .wheel { grid-area: wheel; align-self: center; }
@@ -90,8 +90,8 @@ h3 { font-size: 20px; font-weight: 600; }
   .top .wrap { height: 64px; }
   .brand img { width: 104px; }
   .top nav { gap: 16px; }
-  .top nav a:not(.cta):not([href="#games"]) { display: none; }
-  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "say" "wheel" "panels"; gap: 20px; padding-top: 20px; padding-bottom: 64px; }
+  .top nav a:not(.cta):not([href="#games"]):not([href="#services"]) { display: none; }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "say" "wheel" "panels"; gap: 20px; padding-top: 48px; padding-bottom: 64px; }
   .wheel { width: 100%; max-width: 480px; justify-self: center; }
   .svc { padding: 24px 20px; }
   .games a, .faq, .contact .wrap { grid-template-columns: minmax(0, 1fr); }
