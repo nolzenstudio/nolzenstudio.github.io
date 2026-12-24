@@ -29,55 +29,22 @@
         <h1>마지막 방주를 새&nbsp;행성까지</h1>
         <p class="lead">전쟁으로 멸종 위기에 놓인 종족이 마지막 생존자와 배양 태아를 방주에 싣고 떠납니다. 추격대의 탄막이 방주를 덮칩니다. 당신은 방주 둘레 궤도를 도는 마지막 호위기입니다.</p>
       </div>
-      <div><p class="status">Google Play 출시 준비 중</p><p>Android용 무료 게임입니다.</p></div>
+      <div><p class="status">Google Play 출시 준비 중</p><p>Android용 무료 게임입니다.</p><a class="watch" href="https://youtu.be/dg7YejlwGow" rel="noopener noreferrer">15초 영상 보기</a></div>
     </section>
 
-    <section class="log-band">
-      <div class="wrap log-grid">
-        <div>
-          <h2>모선의 이름을 지어 주세요</h2>
-          <p>첫 출항 전에 모선의 이름을 짓습니다. 그 뒤로 판마다 일어난 일이 항해일지 한 편으로 남습니다. 새 섹터에 처음 닿은 날과 행성에 정착한 날도 기록됩니다.</p>
-          <label for="ship">모선 이름</label>
-          <input id="ship" type="text" maxlength="12" value="새벽호" autocomplete="off" spellcheck="false" aria-describedby="ship-hint">
-          <small id="ship-hint">12글자까지. 이 페이지 안에서만 바뀌고 어디에도 보내거나 저장하지 않습니다.</small>
-        </div>
-        <div class="log">
-        <header><span data-ship>새벽호</span> · 항해일 01일째</header>
-        <p><span data-ship>새벽호</span>의 엔진에 불이 붙었다.</p>
-        <p>구간 5, 기함이 모습을 드러냈다.</p>
-        <p>방랑자의 재앙이 어둠 속으로 가라앉았다.</p>
-        <p>이번 항해로 110광년을 더 왔다.</p>
-        <p>지친 얼굴들이 그래도 웃는다.</p>
+    <section class="roll-band">
+      <div class="wrap roll">
+        <div><h2>직접 굴려 보세요</h2><p>무기 하나가 주사위 하나입니다. 게임에서는 12초마다 자동으로 구르고, 나온 눈이 화력이 됩니다. 마음에 안 드는 주사위를 눌러 다시 굴리고 족보를 맞춰 보세요.</p></div>
+        <div class="table" id="dice" data-none="족보 없음" data-die="주사위" data-re="눌러서 다시 굴리기">
+          <div class="dice"></div>
+          <p class="hand" role="status"></p>
+          <button type="button">모두 굴리기</button>
         </div>
       </div>
     </section>
 
-    <section class="wrap voyage">
-      <h2>한 판은 항해 한 구간</h2>
-      <p>섹터 다섯 개를 지나 추격대 기함까지, 한 판에 약 8분이 걸립니다.</p>
-      <ol>
-      <li>
-        <div><h3>버틴 만큼 나아간다</h3><p>오래 버틸수록 방주가 더 많은 광년(LY)을 나아갑니다. 조작은 엄지 하나로 충분합니다. 궤도를 따라 움직이고 주사위를 튕기면, 조준과 발사는 자동입니다.</p></div>
-        <img class="shot" src="diceorbit/ko/01_main.webp" width="1284" height="725" loading="lazy" alt="방주 둘레를 도는 호위기와 적 탄">
-      </li>
-      <li>
-        <div><h3>기함과 맞선다</h3><p>섹터 다섯 개를 지나면 추격대의 기함이 기다립니다. 기함이 나타난 순간도, 쓰러진 순간도 일지에 남습니다.</p></div>
-        <img class="shot" src="diceorbit/ko/08_boss.webp" width="1284" height="725" loading="lazy" alt="추격대 기함과 싸우는 화면">
-      </li>
-      <li>
-        <div><h3>방주를 키운다</h3><p>모은 부품으로 무장고, 장갑, 정비창, 배양실, 회수반을 강화합니다. 배양실은 앱을 꺼 둔 동안에도 최대 12시간까지 태아를 기릅니다. 깨운 승무원을 배치하면 모듈의 효과가 커집니다.</p></div>
-        <img class="shot" src="diceorbit/ko/03_ark.webp" width="1284" height="725" loading="lazy" alt="방주 모듈 강화와 승무원 배치 화면">
-      </li>
-      <li>
-        <div><h3>행성에 정착한다</h3><p>목표 행성에 닿으면 개척지를 세웁니다. 방주 강화는 처음으로 돌아가지만 유산과 해금한 장비는 남습니다. 다음 세대의 방주는 더 빨리 자라 더 먼 별로 향합니다.</p></div>
-        <img src="diceorbit/planet.webp" width="200" height="180" loading="lazy" alt="" class="planet">
-      </li>
-      </ol>
-    </section>
-
     <section class="wrap fight">
       <h2>스치는 실력이 운을 고친다</h2>
-      <p>무기 하나가 주사위 하나입니다. 무기 주사위는 12초마다 자동으로 구르고, 나온 눈이 화력이 됩니다.</p>
       <div>
       <article>
         <img class="shot" src="diceorbit/ko/04_graze.webp" width="1284" height="725" loading="lazy" alt="">
@@ -109,6 +76,50 @@
       </div>
     </section>
 
+    <section class="wrap voyage">
+      <h2>한 판은 항해 한 구간</h2>
+      <p>섹터 다섯 개를 지나 추격대 기함까지, 한 판에 약 8분이 걸립니다.</p>
+      <ol>
+      <li>
+        <div><h3>버틴 만큼 나아간다</h3><p>오래 버틸수록 방주가 더 많은 광년(LY)을 나아갑니다. 조작은 엄지 하나로 충분합니다. 궤도를 따라 움직이고 주사위를 튕기면, 조준과 발사는 자동입니다.</p></div>
+        <img class="shot" src="diceorbit/ko/01_main.webp" width="1284" height="725" loading="lazy" alt="방주 둘레를 도는 호위기와 적 탄">
+      </li>
+      <li>
+        <div><h3>기함과 맞선다</h3><p>섹터 다섯 개를 지나면 추격대의 기함이 기다립니다. 기함이 나타난 순간도, 쓰러진 순간도 일지에 남습니다.</p></div>
+        <img class="shot" src="diceorbit/ko/08_boss.webp" width="1284" height="725" loading="lazy" alt="추격대 기함과 싸우는 화면">
+      </li>
+      <li>
+        <div><h3>방주를 키운다</h3><p>모은 부품으로 무장고, 장갑, 정비창, 배양실, 회수반을 강화합니다. 배양실은 앱을 꺼 둔 동안에도 최대 12시간까지 태아를 기릅니다. 깨운 승무원을 배치하면 모듈의 효과가 커집니다.</p></div>
+        <img class="shot" src="diceorbit/ko/03_ark.webp" width="1284" height="725" loading="lazy" alt="방주 모듈 강화와 승무원 배치 화면">
+      </li>
+      <li>
+        <div><h3>행성에 정착한다</h3><p>목표 행성에 닿으면 개척지를 세웁니다. 방주 강화는 처음으로 돌아가지만 유산과 해금한 장비는 남습니다. 다음 세대의 방주는 더 빨리 자라 더 먼 별로 향합니다.</p></div>
+        <img src="diceorbit/planet.webp" width="200" height="180" loading="lazy" alt="" class="planet">
+      </li>
+      </ol>
+    </section>
+
+
+    <section class="log-band">
+      <div class="wrap log-grid">
+        <div>
+          <h2>모선의 이름을 지어 주세요</h2>
+          <p>첫 출항 전에 모선의 이름을 짓습니다. 그 뒤로 판마다 일어난 일이 항해일지 한 편으로 남습니다. 새 섹터에 처음 닿은 날과 행성에 정착한 날도 기록됩니다.</p>
+          <label for="ship">모선 이름</label>
+          <input id="ship" type="text" maxlength="12" value="새벽호" autocomplete="off" spellcheck="false" aria-describedby="ship-hint">
+          <small id="ship-hint">12글자까지. 이 페이지 안에서만 바뀌고 어디에도 보내거나 저장하지 않습니다.</small>
+        </div>
+        <div class="log">
+        <header><span data-ship>새벽호</span> · 항해일 01일째</header>
+        <p><span data-ship>새벽호</span>의 엔진에 불이 붙었다.</p>
+        <p>구간 5, 기함이 모습을 드러냈다.</p>
+        <p>방랑자의 재앙이 어둠 속으로 가라앉았다.</p>
+        <p>이번 항해로 110광년을 더 왔다.</p>
+        <p>지친 얼굴들이 그래도 웃는다.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="wrap facts">
       <h2>게임 정보</h2>
       <dl>
@@ -130,14 +141,6 @@
     <p>사업자등록번호 213-12-99626, 통신판매업 신고번호 2025-제주일도2-0029<br>제주도 제주시 고마로 9길 4</p>
     <p>&copy; 2026 NolzenStudio. All rights reserved.</p>
   </footer>
-  <script>
-    (function () {
-      var input = document.getElementById('ship'), names = document.querySelectorAll('[data-ship]');
-      input.addEventListener('input', function () {
-        var name = input.value.trim() || input.defaultValue;
-        names.forEach(function (el) { el.textContent = name; });
-      });
-    })();
-  </script>
+  <script src="diceorbit/page.js"></script>
 </body>
 </html>

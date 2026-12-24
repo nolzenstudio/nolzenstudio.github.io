@@ -20,83 +20,118 @@
     <header class="top">
       <div class="wrap">
         <a class="brand" href="#main"><img src="studio/wordmark.webp" alt="놀젠 스튜디오" width="480" height="147"></a>
-        <nav aria-label="주 메뉴"><a href="#games">게임</a><a href="#services">서비스</a><a href="#process">진행 절차</a><a href="#faq">질문</a><a class="cta" href="#contact">문의</a></nav>
+        <nav aria-label="주 메뉴"><a href="#games">게임</a><a href="#card">명함 만들기</a><a href="#services">서비스</a><a href="#process">진행 절차</a><a href="#faq">질문</a><a class="cta" href="#contact">문의</a></nav>
       </div>
     </header>
     <main id="main">
       <section class="games" id="games" aria-label="게임">
         <a class="dice" href="diceorbit.html">
-          <img src="diceorbit/feature.png" alt="DICE ORBIT" width="1024" height="500" fetchpriority="high">
-          <div><h2>DICE ORBIT</h2><p>탄을 스쳐 무기 주사위를 다시 굴리며, 마지막 방주를 새 행성까지 지키는 레트로 탄막 로그라이트. Android용으로 Google Play 출시를 준비하고 있습니다.</p><span>게임 소개 보기</span></div>
+          <h2><img src="diceorbit/feature.png" alt="DICE ORBIT" width="1024" height="500" fetchpriority="high"></h2>
+          <div><p>탄을 스쳐 무기 주사위를 다시 굴리며, 마지막 방주를 새 행성까지 지키는 레트로 탄막 로그라이트.</p><p class="when">Android용, Google Play 출시 준비 중</p><span>주사위 굴려 보기</span></div>
         </a>
       </section>
 
-      <section class="hero wrap" id="services">
-        <div class="say" id="about">
+      <section class="maker" id="card">
+        <form class="wrap" id="maker">
           <h1>명함 한&nbsp;장부터 게임까지</h1>
-          <p>놀젠 스튜디오는 제주에서 인쇄물을 디자인하고 앱, 게임, 소프트웨어를 개발합니다. 원판에서 필요한 일을 골라 보세요.</p>
-        </div>
-        <div class="wheel">
-          <svg viewBox="40 0 700 730" role="tablist" aria-label="서비스 고르기">
-            <g class="wedge" role="tab" id="tab-card" aria-controls="svc-card" aria-selected="true" aria-label="명함" tabindex="0" style="--dx:13.0px;--dy:-31.4px"><path fill="#e60012" d="M390 380L390.0 80.0A300 300 0 0 1 602.1 167.9Z"/><text fill="#fff"><tspan x="468" y="202">명함</tspan></text></g>
-            <g class="wedge" role="tab" id="tab-flyer" aria-controls="svc-flyer" aria-selected="false" aria-label="전단지·리플렛" tabindex="-1" style="--dx:31.4px;--dy:-13.0px"><path fill="#f39800" d="M390 380L602.1 167.9A300 300 0 0 1 690.0 380.0Z"/><text fill="#231815"><tspan x="579" y="295">전단지</tspan><tspan x="579" y="331">리플렛</tspan></text></g>
-            <g class="wedge" role="tab" id="tab-postcard" aria-controls="svc-postcard" aria-selected="false" aria-label="엽서·스티커" tabindex="-1" style="--dx:31.4px;--dy:13.0px"><path fill="#fff100" d="M390 380L690.0 380.0A300 300 0 0 1 602.1 592.1Z"/><text fill="#231815"><tspan x="579" y="451">엽서</tspan><tspan x="579" y="487">스티커</tspan></text></g>
-            <g class="wedge" role="tab" id="tab-book" aria-controls="svc-book" aria-selected="false" aria-label="책자" tabindex="-1" style="--dx:13.0px;--dy:31.4px"><path fill="#8fc31f" d="M390 380L602.1 592.1A300 300 0 0 1 390.0 680.0Z"/><text fill="#231815"><tspan x="468" y="580">책자</tspan></text></g>
-            <g class="wedge" role="tab" id="tab-app" aria-controls="svc-app" aria-selected="false" aria-label="모바일 앱" tabindex="-1" style="--dx:-13.0px;--dy:31.4px"><path fill="#00a0e9" d="M390 380L390.0 680.0A300 300 0 0 1 177.9 592.1Z"/><text fill="#231815"><tspan x="312" y="562">모바일</tspan><tspan x="312" y="598">앱</tspan></text></g>
-            <g class="wedge" role="tab" id="tab-software" aria-controls="svc-software" aria-selected="false" aria-label="소프트웨어" tabindex="-1" style="--dx:-31.4px;--dy:13.0px"><path fill="#1d2088" d="M390 380L177.9 592.1A300 300 0 0 1 90.0 380.0Z"/><text fill="#fff"><tspan x="201" y="451">소프트</tspan><tspan x="201" y="487">웨어</tspan></text></g>
-            <g class="wedge" role="tab" id="tab-game" aria-controls="svc-game" aria-selected="false" aria-label="모바일 게임" tabindex="-1" style="--dx:-31.4px;--dy:-13.0px"><path fill="#601986" d="M390 380L90.0 380.0A300 300 0 0 1 177.9 167.9Z"/><text fill="#fff"><tspan x="201" y="313">게임</tspan></text></g>
-            <image href="studio/stamp.webp" x="112" y="6" width="236" height="236"/>
-          </svg>
-        </div>
-        <div class="panels">
-          <article class="svc on" id="svc-card" role="tabpanel" aria-labelledby="tab-card" style="--c:#e60012;--t:#fff">
-<h2>명함</h2>
-<p>의견을 최대한 반영해 맞춤 디자인합니다. 시안 2종 가운데 하나를 고르고, 3회까지 수정할 수 있습니다.</p>
+          <div class="stage">
+            <div class="card" id="preview" aria-hidden="true">
+              <div class="face front">
+                <svg viewBox="-115 -115 230 230"><g><path fill="#e60012" transform="rotate(0)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#f39800" transform="rotate(45)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#fff100" transform="rotate(90)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#8fc31f" transform="rotate(135)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#00a0e9" transform="rotate(180)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#1d2088" transform="rotate(225)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#601986" transform="rotate(270)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></g><path class="gap" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path class="slice" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg>
+                <p class="n" data-show="name">홍길동</p>
+                <p class="j" data-show="job">하는 일</p>
+                <p class="p" data-show="tel">010-0000-0000</p>
+              </div>
+              <div class="face back"><svg viewBox="-115 -115 230 230"><circle r="108" fill="#fff"/><g><path fill="#e60012" transform="rotate(0)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#f39800" transform="rotate(45)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#fff100" transform="rotate(90)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#8fc31f" transform="rotate(135)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#00a0e9" transform="rotate(180)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#1d2088" transform="rotate(225)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/><path fill="#601986" transform="rotate(270)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></g></svg></div>
+            </div>
+            <button class="flip" type="button" id="flip" hidden>뒷면 보기</button>
+          </div>
+          <div class="controls">
+            <p class="intro">이름을 적고 색을 골라 보세요. 놀젠 스튜디오는 제주에서 인쇄물을 디자인하고 앱, 게임, 소프트웨어를 개발합니다.</p>
+            <div class="fields">
+              <label>이름<input name="name" maxlength="12" placeholder="홍길동" autocomplete="name"></label>
+              <label>하는 일<input name="job" maxlength="16" placeholder="하는 일" autocomplete="organization-title"></label>
+              <label>연락처<input name="tel" type="tel" maxlength="16" placeholder="010-0000-0000" autocomplete="tel"></label>
+            </div>
+            <div class="opts">
+              <fieldset class="inks"><legend>색</legend><div><label style="--i:0"><input type="radio" name="ink" value="빨강" data-c="#e60012" data-t="#fff" checked><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#e60012" transform="rotate(0)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">빨강</span></label><label style="--i:1"><input type="radio" name="ink" value="주황" data-c="#f39800" data-t="#231815"><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#f39800" transform="rotate(45)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">주황</span></label><label style="--i:2"><input type="radio" name="ink" value="노랑" data-c="#fff100" data-t="#231815"><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#fff100" transform="rotate(90)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">노랑</span></label><label style="--i:3"><input type="radio" name="ink" value="연두" data-c="#8fc31f" data-t="#231815"><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#8fc31f" transform="rotate(135)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">연두</span></label><label style="--i:4"><input type="radio" name="ink" value="하늘" data-c="#00a0e9" data-t="#231815"><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#00a0e9" transform="rotate(180)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">하늘</span></label><label style="--i:5"><input type="radio" name="ink" value="남색" data-c="#1d2088" data-t="#fff"><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#1d2088" transform="rotate(225)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">남색</span></label><label style="--i:6"><input type="radio" name="ink" value="보라" data-c="#601986" data-t="#fff"><svg viewBox="-115 -115 230 230" aria-hidden="true"><path fill="#601986" transform="rotate(270)" d="M0 0L0.0 -100.0A100 100 0 0 1 70.7 -70.7Z"/></svg><span class="sr">보라</span></label></div></fieldset>
+              <div>
+                <fieldset class="seg"><legend>디자인</legend><label><input type="radio" name="side" value="단면" data-won="5000" checked><span>단면</span></label><label><input type="radio" name="side" value="양면" data-won="10000"><span>양면</span></label></fieldset>
+                <fieldset class="seg"><legend>제작 수량</legend><label><input type="radio" name="qty" value="200매" data-won="30000" checked><span>200매</span></label><label><input type="radio" name="qty" value="600매" data-won="80000"><span>600매</span></label><label><input type="radio" name="qty" value="1,000매" data-won="120000"><span>1,000매</span></label></fieldset>
+              </div>
+            </div>
+            <div class="sum">
+              <p role="status"><b id="total">35,000원</b><span id="parts">디자인 5,000원, 제작 30,000원</span></p>
+              <button type="submit">이 내용으로 문의하기</button>
+            </div>
+            <p class="fine">기본 종이, 90×50mm 기준 예상 금액이며 배송은 착불입니다. 화면은 예시이고 실제 시안은 상담 후 새로 디자인합니다. 적은 내용은 이 페이지에만 있고 저장되지 않습니다.</p>
+          </div>
+        </form>
+      </section>
+
+      <section class="services" id="services">
+        <div class="wrap">
+          <h2>만드는 것들</h2>
+          <p>실제 크기 비율대로 놓았습니다. 눌러서 자세히 보세요.</p>
+          <div class="shelf" role="tablist" aria-label="서비스 고르기">
+          <button class="thing" type="button" role="tab" id="tab-card" aria-controls="svc-card" aria-selected="true" tabindex="0"><i class="card"></i><span>명함</span></button>
+          <button class="thing" type="button" role="tab" id="tab-flyer" aria-controls="svc-flyer" aria-selected="false" tabindex="-1"><i class="flyer"></i><span>전단지·리플렛</span></button>
+          <button class="thing" type="button" role="tab" id="tab-postcard" aria-controls="svc-postcard" aria-selected="false" tabindex="-1"><i class="postcard"></i><span>엽서·스티커</span></button>
+          <button class="thing" type="button" role="tab" id="tab-book" aria-controls="svc-book" aria-selected="false" tabindex="-1"><i class="book"></i><span>책자</span></button>
+          <button class="thing" type="button" role="tab" id="tab-app" aria-controls="svc-app" aria-selected="false" tabindex="-1"><i class="app"></i><span>모바일 앱</span></button>
+          <button class="thing" type="button" role="tab" id="tab-software" aria-controls="svc-software" aria-selected="false" tabindex="-1"><i class="software"></i><span>소프트웨어</span></button>
+          <button class="thing" type="button" role="tab" id="tab-game" aria-controls="svc-game" aria-selected="false" tabindex="-1"><i class="game"><img src="diceorbit/ko/01_main.webp" alt="" width="1284" height="725" loading="lazy"></i><span>모바일 게임</span></button>
+          </div>
+          <div class="panels">
+          <article class="svc on" id="svc-card" role="tabpanel" aria-labelledby="tab-card">
+            <h3>명함</h3>
+            <div><p>의견을 최대한 반영해 맞춤 디자인합니다. 시안 2종 가운데 하나를 고르고, 3회까지 수정할 수 있습니다.</p>
 <dl><div><dt>디자인 단면</dt><dd>5,000원</dd></div><div><dt>디자인 양면</dt><dd>10,000원</dd></div><div><dt>제작 200매</dt><dd>30,000원</dd></div><div><dt>제작 600매</dt><dd>80,000원</dd></div><div><dt>제작 1,000매</dt><dd>120,000원</dd></div></dl>
 <p class="fine">제작비는 기본 종이, 90×50mm 기준이며 용지, 재질, 사이즈, 후가공에 따라 달라집니다. 다시 제작할 때 간단한 수정은 디자인비가 없습니다.</p>
-<a class="ask" href="#contact" data-svc="명함">명함 문의하기</a>
+<a class="ask" href="#contact" data-svc="명함">명함 문의하기</a></div>
           </article>
-          <article class="svc" id="svc-flyer" role="tabpanel" aria-labelledby="tab-flyer" style="--c:#f39800;--t:#231815">
-<h2>전단지·리플렛</h2>
-<p>전단지와 리플렛을 디자인하고 인쇄까지 맡아 드립니다.</p><p>원하시면 바로 인쇄할 수 있는 PDF 파일로 전달합니다.</p>
-<a class="ask" href="#contact" data-svc="전단지·리플렛">전단지·리플렛 문의하기</a>
+          <article class="svc" id="svc-flyer" role="tabpanel" aria-labelledby="tab-flyer">
+            <h3>전단지·리플렛</h3>
+            <div><p>전단지와 리플렛을 디자인하고 인쇄까지 맡아 드립니다.</p><p>원하시면 바로 인쇄할 수 있는 PDF 파일로 전달합니다.</p>
+<a class="ask" href="#contact" data-svc="전단지·리플렛">전단지·리플렛 문의하기</a></div>
           </article>
-          <article class="svc" id="svc-postcard" role="tabpanel" aria-labelledby="tab-postcard" style="--c:#fff100;--t:#231815">
-<h2>엽서·스티커</h2>
-<p>엽서, 초대장, 청첩장, 스티커를 디자인하고 제작합니다.</p><p>원하시면 바로 인쇄할 수 있는 PDF 파일로 전달합니다.</p>
-<a class="ask" href="#contact" data-svc="엽서·스티커">엽서·스티커 문의하기</a>
+          <article class="svc" id="svc-postcard" role="tabpanel" aria-labelledby="tab-postcard">
+            <h3>엽서·스티커</h3>
+            <div><p>엽서, 초대장, 청첩장, 스티커를 디자인하고 제작합니다.</p><p>원하시면 바로 인쇄할 수 있는 PDF 파일로 전달합니다.</p>
+<a class="ask" href="#contact" data-svc="엽서·스티커">엽서·스티커 문의하기</a></div>
           </article>
-          <article class="svc" id="svc-book" role="tabpanel" aria-labelledby="tab-book" style="--c:#8fc31f;--t:#231815">
-<h2>책자</h2>
-<p>글자 위주의 간단한 책과 날개가 없는 책표지를 디자인합니다.</p><p class="fine">삽화나 이미지는 직접 제공해 주셔야 하며, 제공한 자료의 저작권 책임은 고객에게 있습니다.</p>
-<a class="ask" href="#contact" data-svc="책자">책자 문의하기</a>
+          <article class="svc" id="svc-book" role="tabpanel" aria-labelledby="tab-book">
+            <h3>책자</h3>
+            <div><p>글자 위주의 간단한 책과 날개가 없는 책표지를 디자인합니다.</p><p class="fine">삽화나 이미지는 직접 제공해 주셔야 하며, 제공한 자료의 저작권 책임은 고객에게 있습니다.</p>
+<a class="ask" href="#contact" data-svc="책자">책자 문의하기</a></div>
           </article>
-          <article class="svc" id="svc-app" role="tabpanel" aria-labelledby="tab-app" style="--c:#00a0e9;--t:#231815">
-<h2>모바일 앱</h2>
-<p>iOS와 Android 앱을 네이티브 또는 하이브리드로 개발합니다.</p><p>기획부터 개발, 출시, 유지보수까지 함께합니다.</p>
-<a class="ask" href="#contact" data-svc="모바일 앱">모바일 앱 문의하기</a>
+          <article class="svc" id="svc-app" role="tabpanel" aria-labelledby="tab-app">
+            <h3>모바일 앱</h3>
+            <div><p>iOS와 Android 앱을 네이티브 또는 하이브리드로 개발합니다.</p><p>기획부터 개발, 출시, 유지보수까지 함께합니다.</p>
+<a class="ask" href="#contact" data-svc="모바일 앱">모바일 앱 문의하기</a></div>
           </article>
-          <article class="svc" id="svc-software" role="tabpanel" aria-labelledby="tab-software" style="--c:#1d2088;--t:#fff">
-<h2>소프트웨어</h2>
-<p>필요에 맞춘 웹과 데스크톱 소프트웨어를 개발합니다.</p><p>기획부터 개발, 출시, 유지보수까지 함께합니다.</p>
-<a class="ask" href="#contact" data-svc="소프트웨어">소프트웨어 문의하기</a>
+          <article class="svc" id="svc-software" role="tabpanel" aria-labelledby="tab-software">
+            <h3>소프트웨어</h3>
+            <div><p>필요에 맞춘 웹과 데스크톱 소프트웨어를 개발합니다.</p><p>기획부터 개발, 출시, 유지보수까지 함께합니다.</p>
+<a class="ask" href="#contact" data-svc="소프트웨어">소프트웨어 문의하기</a></div>
           </article>
-          <article class="svc" id="svc-game" role="tabpanel" aria-labelledby="tab-game" style="--c:#601986;--t:#fff">
-<h2>모바일 게임</h2>
-<p>다양한 장르의 모바일 게임을 기획하고 개발합니다.</p><p><a href="#games">직접 만든 게임, DICE ORBIT 보기</a></p>
-<a class="ask" href="#contact" data-svc="모바일 게임">모바일 게임 문의하기</a>
+          <article class="svc" id="svc-game" role="tabpanel" aria-labelledby="tab-game">
+            <h3>모바일 게임</h3>
+            <div><p>다양한 장르의 모바일 게임을 기획하고 개발합니다.</p><p><a href="#games">직접 만든 게임, DICE ORBIT 보기</a></p>
+<a class="ask" href="#contact" data-svc="모바일 게임">모바일 게임 문의하기</a></div>
           </article>
+          </div>
         </div>
       </section>
 
       <section class="process wrap" id="process">
         <h2>인쇄물은 이렇게 진행합니다</h2>
         <ol>
-          <li><i style="--p:20%"></i><h3>1. 상담</h3><p>원고 내용, 재질, 수량, 희망 납기일을 알려 주세요. 요구 조건을 충분히 상담한 뒤 시작합니다.</p></li>
-          <li><i style="--p:40%"></i><h3>2. 선불 결제</h3><p>인쇄물은 결제가 끝나야 초안 작업에 들어갑니다.</p></li>
-          <li><i style="--p:60%"></i><h3>3. 1차 시안</h3><p>결제를 확인하면 초안을 만들어 1차 시안을 보여 드립니다.</p></li>
-          <li><i style="--p:80%"></i><h3>4. 수정 3회</h3><p>부분 수정과 오탈자 확인은 3회까지 가능합니다. 전면 수정은 추가 금액이 있습니다.</p></li>
-          <li><i style="--p:100%"></i><h3>5. 승인과 제작</h3><p>최종 승인을 받은 뒤에만 인쇄합니다. 완성된 인쇄물은 착불로 보내 드립니다.</p></li>
+          <li><i style="--n:1"></i><h3>1. 상담</h3><p>원고 내용, 재질, 수량, 희망 납기일을 알려 주세요. 요구 조건을 충분히 상담한 뒤 시작합니다.</p></li>
+          <li><i style="--n:3"></i><h3>2. 선불 결제</h3><p>인쇄물은 결제가 끝나야 초안 작업에 들어갑니다.</p></li>
+          <li><i style="--n:4"></i><h3>3. 1차 시안</h3><p>결제를 확인하면 초안을 만들어 1차 시안을 보여 드립니다.</p></li>
+          <li><i style="--n:6"></i><h3>4. 수정 3회</h3><p>부분 수정과 오탈자 확인은 3회까지 가능합니다. 전면 수정은 추가 금액이 있습니다.</p></li>
+          <li><i style="--n:7"></i><h3>5. 승인과 제작</h3><p>최종 승인을 받은 뒤에만 인쇄합니다. 완성된 인쇄물은 착불로 보내 드립니다.</p></li>
         </ol>
       </section>
 
@@ -136,7 +171,7 @@
       </div>
     </footer>
     <script>
-      const tabs = [...document.querySelectorAll('.wedge')], svc = document.getElementById('svc');
+      const tabs = [...document.querySelectorAll('.thing')], svc = document.getElementById('svc');
       function pick(tab, focus) {
         tabs.forEach(t => {
           const on = t === tab;
@@ -144,21 +179,45 @@
           t.tabIndex = on ? 0 : -1;
           document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on', on);
         });
-        svc.value = tab.getAttribute('aria-label');
+        svc.value = tab.textContent.trim();
         if (focus) tab.focus();
       }
       tabs.forEach((t, i) => {
-        t.addEventListener('click', () => {
-          pick(t);
-          // 휴대폰에서는 바뀐 설명이 화면 아래에 있어 보이는 곳까지 올린다
-          const top = document.querySelector('.svc.on').getBoundingClientRect().top;
-          if (top > innerHeight * .6) scrollBy({ top: top - innerHeight * .5 });
-        });
+        t.addEventListener('click', () => pick(t));
         t.addEventListener('keydown', e => {
           const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
           if (step) { e.preventDefault(); pick(tabs[(i + step + tabs.length) % tabs.length], true); }
         });
       });
+
+      const maker = document.getElementById('maker'), preview = document.getElementById('preview'), flip = document.getElementById('flip');
+      const won = n => n.toLocaleString('ko-KR') + '원', chosen = n => maker.querySelector(`[name=${n}]:checked`);
+      function turn(back) { preview.classList.toggle('turned', back); flip.textContent = back ? '앞면 보기' : '뒷면 보기'; }
+      function draw() {
+        const ink = chosen('ink'), side = +chosen('side').dataset.won, qty = +chosen('qty').dataset.won;
+        const s = document.getElementById('card').style;
+        s.setProperty('--c', ink.dataset.c); s.setProperty('--t', ink.dataset.t);
+        s.setProperty('--turn', [...maker.elements.ink].indexOf(ink) * 45 + 'deg');
+        preview.querySelectorAll('[data-show]').forEach(p => { const f = maker.elements[p.dataset.show]; p.textContent = f.value.trim() || f.placeholder; });
+        document.getElementById('total').textContent = won(side + qty);
+        document.getElementById('parts').textContent = `디자인 ${won(side)}, 제작 ${won(qty)}`;
+        flip.hidden = chosen('side').value !== '양면';
+      }
+      maker.addEventListener('input', e => { draw(); if (e.target.name === 'side') turn(e.target.value === '양면'); else if (e.target.type !== 'radio') turn(false); });
+      flip.addEventListener('click', () => turn(!preview.classList.contains('turned')));
+      maker.addEventListener('submit', e => {
+        e.preventDefault();
+        const f = maker.elements, msg = document.getElementById('msg');
+        const lines = [['이름', f.name.value], ['하는 일', f.job.value], ['연락처', f.tel.value], ['색', chosen('ink').value], ['디자인', chosen('side').value], ['수량', chosen('qty').value], ['예상 금액', document.getElementById('total').textContent]];
+        const text = lines.filter(l => l[1].trim()).map(l => l.join(': ')).join('\n');
+        // 이미 쓴 문의 내용은 지우지 않고, 앞서 넣은 명함 내용만 바꾼다
+        msg.value = msg.dataset.card && msg.value.includes(msg.dataset.card) ? msg.value.replace(msg.dataset.card, () => text) : [text, msg.value].filter(Boolean).join('\n\n');
+        msg.dataset.card = text;
+        svc.value = '명함';
+        msg.focus({ preventScroll: true });
+        document.getElementById('contact').scrollIntoView();
+      });
+      draw();
       document.documentElement.classList.add('js');
 
       const mail = 'nolzenstudio@gmail.com', note = document.getElementById('note');

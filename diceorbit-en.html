@@ -29,55 +29,22 @@
         <h1>Escort the last ark to a new world</h1>
         <p class="lead">Driven to the edge of extinction by war, a species loads its last survivors and incubating embryos onto an ark. A pursuing fleet buries the ark in bullets. You fly the last escort, circling it in orbit.</p>
       </div>
-      <div><p class="status">Coming soon to Google Play</p><p>A free game for Android.</p></div>
+      <div><p class="status">Coming soon to Google Play</p><p>A free game for Android.</p><a class="watch" href="https://youtu.be/dg7YejlwGow" rel="noopener noreferrer">Watch the 15-second trailer</a></div>
     </section>
 
-    <section class="log-band">
-      <div class="wrap log-grid">
-        <div>
-          <h2>Name your ship</h2>
-          <p>You name your ship before your first launch. After that, every run becomes one entry in its log. The day you first reach a new sector and the day you settle a planet are recorded too.</p>
-          <label for="ship">Ship name</label>
-          <input id="ship" type="text" maxlength="12" value="Dawn" autocomplete="off" spellcheck="false" aria-describedby="ship-hint">
-          <small id="ship-hint">Up to 12 characters. It only changes this page and is not sent or saved anywhere.</small>
-        </div>
-        <div class="log">
-        <header><span data-ship>Dawn</span> · DAY 01</header>
-        <p><span data-ship>Dawn</span>'s engines flared to life.</p>
-        <p>Leg 5: the flagship revealed itself.</p>
-        <p>Wanderer's Bane sank into the dark.</p>
-        <p>This voyage carried us 110 <span style="white-space: nowrap">light-years</span> on.</p>
-        <p>Tired faces, but still smiling.</p>
+    <section class="roll-band">
+      <div class="wrap roll">
+        <div><h2>Roll for yourself</h2><p>Every weapon is a die. In the game they roll automatically every 12 seconds, and the result sets your firepower. Tap a die you do not like to reroll it, and try to land a combo.</p></div>
+        <div class="table" id="dice" data-none="No combo" data-die="Die" data-re="tap to reroll">
+          <div class="dice"></div>
+          <p class="hand" role="status"></p>
+          <button type="button">Roll all</button>
         </div>
       </div>
     </section>
 
-    <section class="wrap voyage">
-      <h2>Each run is one leg of the voyage</h2>
-      <p>Cross five sectors to reach the pursuing flagship. A run takes about 8 minutes.</p>
-      <ol>
-      <li>
-        <div><h3>Hold out to travel farther</h3><p>The longer you last, the more light-years (LY) the ark travels. One thumb is enough: move along your orbit and flick dice. Aiming and firing are automatic.</p></div>
-        <img class="shot" src="diceorbit/en/01_main.webp" width="1284" height="725" loading="lazy" alt="The escort circling the ark among enemy bullets">
-      </li>
-      <li>
-        <div><h3>Face the flagship</h3><p>Past the fifth sector, the flagship of the pursuing fleet is waiting. Your log records when it appears and when it falls.</p></div>
-        <img class="shot" src="diceorbit/en/08_boss.webp" width="1284" height="725" loading="lazy" alt="A battle with the pursuing flagship">
-      </li>
-      <li>
-        <div><h3>Grow the ark</h3><p>Spend the parts you earn on the Armory, Armor, Dock, Incubator and Salvage modules. The Incubator keeps growing embryos for up to 12 hours while the app is closed. Wake them as crew and assign them to make modules stronger.</p></div>
-        <img class="shot" src="diceorbit/en/03_ark.webp" width="1284" height="725" loading="lazy" alt="The ark screen with module upgrades and crew">
-      </li>
-      <li>
-        <div><h3>Settle a planet</h3><p>Reach the target planet and settle it. The ark's upgrades reset, but your Legacy and unlocked gear stay. The next generation grows faster and heads for a farther star.</p></div>
-        <img src="diceorbit/planet.webp" width="200" height="180" loading="lazy" alt="" class="planet">
-      </li>
-      </ol>
-    </section>
-
     <section class="wrap fight">
       <h2>Graze to fix your luck</h2>
-      <p>Every weapon is a die. Your weapon dice roll automatically every 12 seconds, and the result sets your firepower.</p>
       <div>
       <article>
         <img class="shot" src="diceorbit/en/04_graze.webp" width="1284" height="725" loading="lazy" alt="">
@@ -109,6 +76,50 @@
       </div>
     </section>
 
+    <section class="wrap voyage">
+      <h2>Each run is one leg of the voyage</h2>
+      <p>Cross five sectors to reach the pursuing flagship. A run takes about 8 minutes.</p>
+      <ol>
+      <li>
+        <div><h3>Hold out to travel farther</h3><p>The longer you last, the more light-years (LY) the ark travels. One thumb is enough: move along your orbit and flick dice. Aiming and firing are automatic.</p></div>
+        <img class="shot" src="diceorbit/en/01_main.webp" width="1284" height="725" loading="lazy" alt="The escort circling the ark among enemy bullets">
+      </li>
+      <li>
+        <div><h3>Face the flagship</h3><p>Past the fifth sector, the flagship of the pursuing fleet is waiting. Your log records when it appears and when it falls.</p></div>
+        <img class="shot" src="diceorbit/en/08_boss.webp" width="1284" height="725" loading="lazy" alt="A battle with the pursuing flagship">
+      </li>
+      <li>
+        <div><h3>Grow the ark</h3><p>Spend the parts you earn on the Armory, Armor, Dock, Incubator and Salvage modules. The Incubator keeps growing embryos for up to 12 hours while the app is closed. Wake them as crew and assign them to make modules stronger.</p></div>
+        <img class="shot" src="diceorbit/en/03_ark.webp" width="1284" height="725" loading="lazy" alt="The ark screen with module upgrades and crew">
+      </li>
+      <li>
+        <div><h3>Settle a planet</h3><p>Reach the target planet and settle it. The ark's upgrades reset, but your Legacy and unlocked gear stay. The next generation grows faster and heads for a farther star.</p></div>
+        <img src="diceorbit/planet.webp" width="200" height="180" loading="lazy" alt="" class="planet">
+      </li>
+      </ol>
+    </section>
+
+
+    <section class="log-band">
+      <div class="wrap log-grid">
+        <div>
+          <h2>Name your ship</h2>
+          <p>You name your ship before your first launch. After that, every run becomes one entry in its log. The day you first reach a new sector and the day you settle a planet are recorded too.</p>
+          <label for="ship">Ship name</label>
+          <input id="ship" type="text" maxlength="12" value="Dawn" autocomplete="off" spellcheck="false" aria-describedby="ship-hint">
+          <small id="ship-hint">Up to 12 characters. It only changes this page and is not sent or saved anywhere.</small>
+        </div>
+        <div class="log">
+        <header><span data-ship>Dawn</span> · DAY 01</header>
+        <p><span data-ship>Dawn</span>'s engines flared to life.</p>
+        <p>Leg 5: the flagship revealed itself.</p>
+        <p>Wanderer's Bane sank into the dark.</p>
+        <p>This voyage carried us 110 <span style="white-space: nowrap">light-years</span> on.</p>
+        <p>Tired faces, but still smiling.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="wrap facts">
       <h2>Game info</h2>
       <dl>
@@ -130,14 +141,6 @@
     <p>Business registration no. 213-12-99626, mail-order sales registration no. 2025-제주일도2-0029<br>4 Gomaro 9-gil, Jeju-si, Jeju-do, Republic of Korea</p>
     <p>&copy; 2026 NolzenStudio. All rights reserved.</p>
   </footer>
-  <script>
-    (function () {
-      var input = document.getElementById('ship'), names = document.querySelectorAll('[data-ship]');
-      input.addEventListener('input', function () {
-        var name = input.value.trim() || input.defaultValue;
-        names.forEach(function (el) { el.textContent = name; });
-      });
-    })();
-  </script>
+  <script src="diceorbit/page.js"></script>
 </body>
 </html>
