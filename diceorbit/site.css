@@ -1,4 +1,6 @@
 @font-face { font-family: "Galmuri11"; src: url("galmuri11-subset.woff") format("woff"); font-display: swap; }
+@font-face { font-family: "Gothic A1"; src: url("../studio/gothic-a1-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Gothic A1"; src: url("../studio/gothic-a1-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
 :root {
   --void: #05060f; --hull: #0d1030; --cyan: #58eefa; --amber: #ffd45c;
   --text: #dfe3f7; --dim: #a3a9cc;
@@ -6,7 +8,7 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { background: var(--void); color: var(--text); font: 17px/1.75 -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: break-word; }
+body { background: var(--void); color: var(--text); font: 17px/1.75 "Gothic A1", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: break-word; }
 img { display: block; width: 100%; height: auto; }
 a { color: var(--cyan); text-underline-offset: 4px; }
 :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
@@ -20,7 +22,7 @@ p { max-width: 38em; }
 .top nav { display: flex; gap: 24px; }
 .top a { color: var(--text); }
 .intro { display: grid; grid-template-columns: 3fr 2fr; gap: 16px 64px; align-items: end; padding-top: 32px; padding-bottom: 112px; }
-.intro .status { color: var(--cyan); font-family: var(--pixel); font-size: 24px; line-height: 1.5; }
+.intro .status { color: var(--cyan); font-family: var(--pixel); font-size: 24px; line-height: 1.5; margin-bottom: 8px; }
 .intro .lead { margin-top: 16px; }
 
 /* 모선 이름과 항해일지 */
@@ -35,9 +37,9 @@ p { max-width: 38em; }
 
 /* 항로: 특징 그림의 점선 항로를 그대로 잇는다 */
 .voyage { padding-top: 112px; padding-bottom: 80px; }
-.voyage ol { list-style: none; margin-top: 48px; }
-.voyage li { position: relative; display: grid; grid-template-columns: 2fr 3fr; gap: 48px; align-items: center; padding: 0 0 72px 56px; }
-.voyage li::before { content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 6px; background: repeating-linear-gradient(var(--cyan) 0 6px, transparent 6px 20px); opacity: .55; }
+.voyage ol { position: relative; list-style: none; margin-top: 48px; }
+.voyage li { display: grid; grid-template-columns: 2fr 3fr; gap: 48px; align-items: center; padding: 0 0 72px 56px; }
+.voyage ol::before { content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 6px; background: repeating-linear-gradient(var(--cyan) 0 6px, transparent 6px 20px); opacity: .55; }
 .voyage li:last-child { padding-bottom: 0; }
 .shot { border: 1px solid #2a7f88; }
 .fight { padding-top: 32px; padding-bottom: 112px; }

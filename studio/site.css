@@ -28,12 +28,12 @@ h3 { font-size: 20px; font-weight: 600; }
 .top nav .cta { background: var(--ink); color: #fff; padding: 8px 20px; }
 
 /* 원판: 고른 조각이 로고처럼 바깥으로 빠져나온다 */
-.hero { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "say wheel" "panels wheel"; grid-template-rows: auto 1fr; gap: 32px 48px; padding-top: 72px; padding-bottom: 96px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "say wheel" "panels wheel"; grid-template-rows: auto 1fr; gap: 32px 48px; padding-top: 72px; }
 .say { grid-area: say; }
 .say p { margin-top: 20px; max-width: 32em; }
 .wheel { grid-area: wheel; align-self: center; }
 .wheel svg { display: block; width: 100%; overflow: visible; }
-.wedge { cursor: pointer; outline: none; transition: transform .35s cubic-bezier(.3, 1.5, .5, 1); }
+.wedge { cursor: pointer; outline: none; transition: transform .25s cubic-bezier(.2, 0, 0, 1); }
 .wedge text { font-size: 29px; font-weight: 800; letter-spacing: -.02em; text-anchor: middle; pointer-events: none; }
 .wedge[aria-selected="true"] { transform: translate(var(--dx), var(--dy)); }
 .wedge:focus-visible path { stroke: var(--ink); stroke-width: 6; }
@@ -72,13 +72,17 @@ h3 { font-size: 20px; font-weight: 600; }
 .contact h2 { margin-bottom: 24px; }
 .mail { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-bottom: 12px; }
 .mail a { font-size: 22px; font-weight: 600; overflow-wrap: anywhere; }
-.contact button { font: inherit; font-weight: 600; cursor: pointer; border: 2px solid var(--ink); background: none; color: var(--ink); padding: 6px 14px; }
+.contact button { font: inherit; font-weight: 600; cursor: pointer; border: 2px solid var(--ink); background: none; color: var(--ink); padding: 6px 14px; transition: background-color .15s, color .15s; }
 .contact form { display: grid; }
 .contact label { font-weight: 600; margin-bottom: 6px; }
 .contact select, .contact textarea { font: inherit; color: inherit; background: #fff; border: 2px solid var(--ink); border-radius: 0; padding: 12px; margin-bottom: 20px; width: 100%; }
 .contact textarea { resize: vertical; }
 .contact ::placeholder { color: #6b625f; opacity: 1; }
 .contact form button { background: var(--ink); color: #fff; padding: 14px 20px; }
+@media (hover: hover) {
+  .contact button:hover { background: var(--ink); color: #fff; }
+  .contact form button:hover { background: #fff; color: var(--ink); }
+}
 .contact form .fine { margin-top: 12px; }
 
 .foot { background: var(--ink); color: #e4dfdd; font-size: 14px; padding: 48px 0; }
@@ -91,7 +95,7 @@ h3 { font-size: 20px; font-weight: 600; }
   .brand img { width: 104px; }
   .top nav { gap: 16px; }
   .top nav a:not(.cta):not([href="#games"]):not([href="#services"]) { display: none; }
-  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "say" "wheel" "panels"; gap: 20px; padding-top: 48px; padding-bottom: 64px; }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "say" "wheel" "panels"; gap: 20px; padding-top: 48px; }
   .wheel { width: 100%; max-width: 480px; justify-self: center; }
   .svc { padding: 24px 20px; }
   .games a, .faq, .contact .wrap { grid-template-columns: minmax(0, 1fr); }
