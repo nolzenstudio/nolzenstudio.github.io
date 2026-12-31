@@ -123,6 +123,9 @@ h3 { font-size: 20px; font-weight: 600; }
 .games .when { margin: 12px 0 20px; font-size: 16px; color: #ffd45c; }
 .games span { display: inline-block; font-weight: 600; border: 2px solid currentColor; padding: 10px 20px; }
 @media (hover: hover) { .games a:hover span { background: #fff; color: #05060f; } }
+.galaxy { background: #2e2a60; }
+.galaxy img { view-transition-name: dice-galaxy; }
+.galaxy h2 { font: 400 clamp(36px, 4.4vw, 60px)/1.2 var(--head); margin-bottom: 12px; }
 .games :focus-visible { outline-color: var(--yellow); outline-offset: -6px; }
 
 .process { padding-top: 112px; padding-bottom: 112px; }

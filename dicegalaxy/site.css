@@ -1,0 +1,64 @@
+/* 색은 특징 그림의 하늘과 게임 화면에서 가져왔다 */
+@font-face { font-family: "Gasoek One"; src: url("../studio/gasoek-one.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Gothic A1"; src: url("../studio/gothic-a1-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Gothic A1"; src: url("../studio/gothic-a1-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+:root {
+  --sky: #2e2a60; --night: #17152f; --text: #f6f1e4; --dim: #c3bfe0; --gold: #ffd073;
+  --green: #62bf70; --red: #f0776c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+@view-transition { navigation: auto; }
+body { background: var(--sky); color: var(--text); font: 17px/1.75 "Gothic A1", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: break-word; }
+img { display: block; width: 100%; height: auto; }
+a { color: var(--gold); text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+h1, h2 { line-height: 1.25; text-wrap: balance; }
+h1 { font: 400 80px/1.15 "Gasoek One", "Malgun Gothic", sans-serif; }
+h2 { font-size: 40px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 16px; }
+h3 { font-size: 24px; font-weight: 800; line-height: 1.4; margin-bottom: 4px; }
+p { max-width: 38em; }
+.wrap { max-width: 1088px; margin: 0 auto; padding: 0 32px; }
+.top { display: flex; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
+.top a { color: var(--text); }
+.hero { border-radius: 24px; view-transition-name: dice-galaxy; }
+.shot { border-radius: 20px; }
+
+.intro { display: grid; grid-template-columns: 3fr 2fr; gap: 24px 64px; align-items: end; padding-top: 40px; padding-bottom: 104px; }
+.intro .lead { margin-top: 16px; }
+.intro .status { font-size: 24px; font-weight: 800; color: var(--gold); }
+
+.night { background: var(--night); }
+.uses, .ways, .more, .facts { padding-top: 104px; padding-bottom: 104px; }
+.uses ul { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 48px; }
+.uses h3 { margin-top: 24px; }
+.grow h3 { color: var(--green); } .raid h3 { color: var(--red); } .envoy h3 { color: var(--gold); }
+
+.ways { display: grid; grid-template-columns: 3fr 2fr; gap: 64px; align-items: center; }
+.ways dl { margin: 32px 0; }
+.ways dt { font-size: 24px; font-weight: 800; line-height: 1.4; }
+.ways dd { margin-bottom: 20px; }
+.ways h2 + p + p { margin-top: 16px; }
+.ways h2:not(:first-child) { margin-top: 56px; }
+
+.more { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.more .shot { max-width: 360px; margin-bottom: 32px; }
+.more p + p { margin-top: 12px; }
+
+.facts dl { display: grid; grid-template-columns: max-content 1fr; gap: 12px 48px; margin-top: 32px; }
+.facts dt { color: var(--dim); }
+.facts dd { overflow-wrap: anywhere; }
+.foot { padding-top: 32px; padding-bottom: 48px; color: var(--dim); font-size: 14px; }
+.foot p { max-width: none; }
+@media (max-width: 760px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  h1 { font-size: 52px; } h2 { font-size: 28px; }
+  .hero { border-radius: 16px; }
+  .intro, .uses ul, .ways, .more { grid-template-columns: minmax(0, 1fr); }
+  .intro { padding-top: 28px; padding-bottom: 64px; }
+  .uses, .ways, .more, .facts { padding-top: 64px; padding-bottom: 64px; }
+  .ways { gap: 40px; }
+  .shot, .more .shot { max-width: 300px; }
+  .more .shot { margin-bottom: 24px; }
+  .facts dl { grid-template-columns: 1fr; gap: 0; }
+  .facts dd { margin-bottom: 16px; }
+}
