@@ -27,7 +27,7 @@ p { max-width: 38em; }
 .intro .lead { margin-top: 16px; }
 
 .intro .watch, .table > button { display: inline-block; font: 24px/1.5 var(--pixel); color: var(--void); background: var(--amber); border: 2px solid var(--amber); padding: 8px 20px; text-decoration: none; cursor: pointer; }
-.intro .watch { margin-top: 20px; }
+.intro .watch { margin: 20px 12px 0 0; }
 @media (hover: hover) { .intro .watch:hover, .table > button:hover { background: none; color: var(--amber); } }
 main > .wrap:first-child img { view-transition-name: dice-orbit; }
 
